@@ -1,0 +1,1010 @@
+================================================================================
+DATASET: SENIOR CITIZEN SCAM VS. LEGITIMATE MESSAGE CLASSIFICATION (1,000 ITEMS)
+FORMAT: [ID] | [LABEL] | [CATEGORY] | [MESSAGE_TEXT]
+LABELS: SCAM (500), LEGIT (500)
+================================================================================
+
+0001 | SCAM | Tech Support | CRITICAL ALERT: Your Windows Defender subscription expired today. Your computer is now exposed to 4 severe viruses. Call Microsoft Support immediately at 1-800-555-0192 to renew and protect your bank accounts.
+0002 | LEGIT | Tech Support | Microsoft Account Security: A new sign-in was detected on your Windows device in Houston, TX. If this was you, no action is needed. If not, visit account.microsoft.com to review your recent activity.
+0003 | SCAM | Family Emergency | Hi Grandma, it's me. I'm in trouble and I'm at the police station. Please don't tell Mom and Dad. I need $1,500 for bail right away. Can you go to the store and get Apple gift cards and read me the numbers?
+0004 | LEGIT | Family | Hi Grandma! Just wanted to let you know my flight landed safely. I'll give you a call tonight around 7 PM once I get settled into the hotel. Love you!
+0005 | SCAM | Government / IRS | FINAL NOTICE: The IRS has issued a warrant for your arrest due to unpaid taxes from 2023. You must call our legal department at 1-888-555-0144 within 2 hours to settle this balance via wire transfer or face immediate custody.
+0006 | LEGIT | Government / IRS | Internal Revenue Service: Reminder that your annual tax return deadline is April 15. The IRS will never initiate contact via text message or demand immediate payment over the phone. Visit irs.gov for official account information.
+0007 | SCAM | Medicare / Healthcare | Medicare Update: You qualify for a new 2026 plastic Medicare card with extra dental and grocery benefits! Reply YES and send your Medicare number and date of birth so we can mail your new card today.
+0008 | LEGIT | Medicare / Healthcare | Medicare Reminder: Open Enrollment ends December 7. To review your current health or drug plan options for next year, visit Medicare.gov or call 1-800-MEDICARE (1-800-633-4227).
+0009 | SCAM | Bank / Fraud Alert | Wells Fargo Fraud Dept: We detected an unauthorized $850 charge at Walmart. Reply NO to cancel. If you do not reply within 15 minutes, the funds will be permanently removed. Click here to verify your PIN: http://wf-verify-alert-99.com
+0010 | LEGIT | Bank / Fraud Alert | Wells Fargo Free Msg: Did you attempt a purchase of $850.00 at WALMART? Reply YES or NO. Do not share this code or your PIN with anyone. Call the number on the back of your card if you have questions.
+0011 | SCAM | Package Delivery | USPS: Your package could not be delivered due to an incomplete street address. Please update your delivery preferences and pay a $0.35 redelivery fee here: http://usps-track-info-help.net
+0012 | LEGIT | Package Delivery | USPS Informed Delivery: Your package with tracking number 9400111899562019283746 is out for delivery today between 1:00 PM and 4:00 PM. Reply STOP to opt out.
+0013 | SCAM | Social Security | SSA ALERT: Your Social Security Number has been suspended due to suspicious criminal activity in Texas. All your benefits will be frozen today unless you call Officer Miller at 1-877-555-0183 immediately.
+0014 | LEGIT | Social Security | Social Security Administration: Your monthly benefit statement is now available online. Sign in to your personal my Social Security account at ssa.gov to view your payment details.
+0015 | SCAM | Sweepstakes | CONGRATULATIONS! You are the 2nd place winner in the Publishers Clearing House Senior Giveaway! You won $250,000 and a new car. To claim your prize, you must first pay the $499 processing and tax fee via Zelle.
+0016 | LEGIT | Retail / Promotions | Walgreens: Thanks for being a myWalgreens member! You have $5 in Walgreens Cash rewards ready to use on your next in-store or online purchase. Show your barcode at checkout.
+0017 | SCAM | Utility Company | URGENT: Your electric bill is severely past due. A technician is scheduled to disconnect your power in 45 minutes. Call 1-866-555-0129 now to pay over the phone and stop disconnection.
+0018 | LEGIT | Utility Company | CenterPoint Energy: Your monthly statement for account ending in 4821 is ready. Your balance of $112.40 is scheduled for AutoPay on December 18. Log in to your online account to view your bill.
+0019 | SCAM | Wrong Number / Romance | Hello, is this Dr. Thomas? Oh, I am so sorry, I must have the wrong number! You seem like a very kind person though. My name is Clara, I live in California and love gardening. Would you like to be friends?
+0020 | LEGIT | Medical Appointment | Reminder: You have an appointment with Dr. Thomas at Oak Street Medical Clinic tomorrow, Dec 6, at 10:30 AM. Please reply C to confirm or call 713-555-0199 to reschedule.
+0021 | SCAM | Bank / Account Locked | Chase Bank: Your checking account has been temporarily locked due to unusual login attempts. Verify your identity immediately to restore access: http://chase-secure-login-update.org
+0022 | LEGIT | Bank / Statement | Chase: Your monthly checking statement is now available. Sign in to the Chase Mobile app or chase.com to view your statement. We will never ask for your password via text.
+0023 | SCAM | Retail / Fake Order | Amazon: Thank you for your order of an Apple MacBook Pro ($1,899.00). This amount will be charged to your bank account today. If you did not authorize this purchase, call Amazon Billing at 1-888-555-0177 immediately.
+0024 | LEGIT | Retail / Order Update | Amazon: Your package containing "Large Print Crossword Puzzle Book" has shipped and will arrive Thursday. Track your package in the Amazon app.
+0025 | SCAM | Toll Road / DMV | Texas DMV Final Notice: You have an unpaid toll invoice of $6.50. Failure to pay within 24 hours will result in a $100 late fee and suspension of your driver's license. Pay now at: http://tx-dot-pay-tolls.com
+0026 | LEGIT | Toll Road / Account | HCTRA Reminder: Your EZ TAG account balance is low ($4.20). Your account will automatically replenish using your payment method on file. Visit hctra.org to manage your account.
+0027 | SCAM | Charity / Phishing | Red Cross Emergency Appeal: Help victims of the recent hurricane! Donate $50 right now by texting GIVE to 88492 or clicking http://redcross-donate-fast.info to enter your credit card details.
+0028 | LEGIT | Pharmacy | CVS Pharmacy: Your prescription for LISINOPRIL is ready for pickup at 1200 Main St. Pharmacy hours today are 9:00 AM - 7:00 PM. Reply STOP to unsubscribe.
+0029 | SCAM | Tech Support / Refund | Best Buy Geek Squad: Your 2-year antivirus protection plan has automatically renewed for $399.99. If you wish to cancel and receive a full refund, call our cancellation desk at 1-800-555-0166 within 24 hours.
+0030 | LEGIT | Retail / Service | Best Buy: Thank you for visiting Geek Squad today. Your repair ticket #GS-99281 is complete and your laptop is ready for pickup at our store.
+0031 | SCAM | Payment App | PayPal Alert: You sent a payment of $600.00 USD to "CryptoExchange LLC". If you didn't make this transaction, call our fraud hotline at 1-855-555-0112 to stop the transfer before it clears.
+0032 | LEGIT | Payment App | PayPal: Security code: 482910. Use this code to finish logging in. Don't share this code with anyone; our employees will never ask for it.
+0033 | SCAM | Jury Duty / Legal | Harris County Sheriff's Office: You failed to appear for federal jury duty today. A bench warrant has been issued. Call Sgt. Davis at 1-832-555-0155 immediately to pay a fine and clear the warrant.
+0034 | LEGIT | Local Government | City of Houston 311: Thank you for your service request #26-004912 regarding street light repair. A crew has been assigned and will inspect the area within 5 business days.
+0035 | SCAM | Investment / Crypto | Hi! My uncle works at a major Wall Street firm and gave me insider tips on a guaranteed gold and crypto investment that doubles your retirement savings in 30 days. Let me help you set up an account!
+0036 | LEGIT | Financial / Retirement | Vanguard: Your quarterly retirement account summary is ready. Log in at vanguard.com to review your portfolio performance and tax documents.
+0037 | SCAM | Streaming Service | NETFLIX: Your last payment was declined. Your membership is on hold. Update your payment method within 12 hours to avoid permanent account deletion: http://netflix-billing-update-help.com
+0038 | LEGIT | Streaming Service | Netflix: Your monthly subscription of $15.49 was processed on Dec 1. Thank you for being a member. Visit netflix.com/youraccount to manage your plan.
+0039 | SCAM | Verification Code Theft | URGENT NEIGHBOR ALERT: I found a lost dog with your phone number on the tag! To prove you are the owner, I just sent a 6-digit Google verification code to your phone. Please text that code back to me right now!
+0040 | LEGIT | Community App | Nextdoor Digest: Trending in your neighborhood: "Lost golden retriever spotted near Oak Park wearing a blue collar." View post and comment in the Nextdoor app.
+0041 | SCAM | Tech Support | Apple Security Warning: Your iCloud has been breached and 19 photos were stolen. Call Apple Support at 1-844-555-0190 immediately to secure your iPhone before your contacts are deleted.
+0042 | LEGIT | Tech Support | Apple: Your Apple ID was used to sign in to iCloud on an iPad. If you recently signed in to this device, you can disregard this message. Visit appleid.apple.com to manage your account.
+0043 | SCAM | Family Emergency | Hey Grandpa, I got into a minor fender bender and broke my nose so I sound weird. I'm at the clinic and need $800 for the deductible before they treat me. Please don't tell Dad, can you wire it to me?
+0044 | LEGIT | Family | Hey Grandpa, it's Sarah! Are we still on for Sunday dinner at 5? Let me know if you want me to pick up some rolls from the bakery on my way over.
+0045 | SCAM | Government / Stimulus | U.S. Treasury Dept: You have an unclaimed Senior Cost-of-Living relief check of $1,400 waiting. Enter your bank routing number and SSN here to receive direct deposit today: http://treasury-senior-relief.org
+0046 | LEGIT | Government / Benefits | Veterans Affairs: Your monthly disability compensation payment has been scheduled. Log in to VA.gov to view your payment history and benefit letters.
+0047 | SCAM | Medicare / Medical Device | FREE MEDICARE BRACE: Seniors with back or knee pain qualify for a free orthopedic brace covered 100% by Medicare! Reply with your full name and Medicare ID number to claim yours today.
+0048 | LEGIT | Healthcare / Insurance | Blue Cross Blue Shield: Your Explanation of Benefits (EOB) for your recent doctor visit is now available. Log in to your member portal to view details. No action is required.
+0049 | SCAM | Bank / Fraud Alert | Bank of America Alert: Your debit card was used in Miami, FL for $1,240.00. If this wasn't you, call 1-888-555-0133 immediately and provide your 16-digit card number to reverse the charge.
+0050 | LEGIT | Bank / Security | Bank of America: A new payee was added to your Bill Pay profile. If you authorized this change, no action is needed. If not, please call the number on the back of your debit card.
+0051 | SCAM | Package Delivery | FedEx Express: Delivery Attempted - Signature Required. We could not leave your parcel. Reschedule delivery and confirm your residential address at: http://fedex-reschedule-parcel.com
+0052 | LEGIT | Package Delivery | FedEx: Your shipment from Chewy.com (Tracking #784920194821) is scheduled for delivery tomorrow by 8:00 PM. Manage delivery options at fedex.com.
+0053 | SCAM | Social Security | SOCIAL SECURITY NOTICE: Due to a new federal law, you must verify your identity to continue receiving monthly retirement deposits. Click here before 5 PM today: http://ssa-benefit-verify2026.com
+0054 | LEGIT | Social Security | SSA: Remember, Social Security will never threaten to suspend your benefits or demand payment via gift cards, wire transfers, or cryptocurrency. Report scams at oig.ssa.gov.
+0055 | SCAM | Sweepstakes | Mega Millions Senior Winner! Your phone number was randomly selected in our annual charity draw for $500,000! Call Claim Agent Robert at 1-876-555-0148 to arrange delivery of your cashier's check.
+0056 | LEGIT | Retail / Loyalty | Kroger: Your digital coupons have been clipped! You saved $14.50 on today's grocery order. View your digital receipt anytime in the Kroger app.
+0057 | SCAM | Utility Company | Water Dept Urgent Notice: Your municipal water service will be shut off at 3:00 PM today due to an unpaid balance of $184.20. Call 1-855-555-0194 to pay immediately with a prepaid debit card.
+0058 | LEGIT | Utility Company | Texas Gas Service: Thank you for your payment of $64.15 received on Dec 3. Your current account balance is $0.00. Have a great day!
+0059 | SCAM | Wrong Number / Romance | Good morning! Are we still meeting for golf at the country club today? Oh, excuse me, I typed the wrong digit! You must be a gentleman though. I am a retired architect in Seattle, how is your day going?
+0060 | LEGIT | Service Appointment | Reminder: Your dental cleaning with Dr. Patel is scheduled for Monday, Dec 8 at 9:00 AM. Reply YES to confirm or call 281-555-0142 if you need to reschedule.
+0061 | SCAM | Bank / Phishing | Citibank Security: Unusual activity detected on your Citi Double Cash card. Your card is suspended. Restore access now by verifying your SSN and password at: http://citi-card-restore-help.com
+0062 | LEGIT | Bank / Payment | Citi Alert: Thank you for your credit card payment of $210.00. Your available credit has been updated. Log in to citi.com for full account details.
+0063 | SCAM | Retail / Fake Order | Walmart.com: Your order #WM-994812 for an iPhone 16 Pro Max ($1,199.00) is confirmed. If you did not place this order, call our fraud prevention line at 1-800-555-0121 right away.
+0064 | LEGIT | Retail / Pickup | Walmart: Your grocery pickup order is ready! Park in a designated pickup stall and check in using the Walmart app so an associate can bring your items out.
+0065 | SCAM | Toll Road / DMV | EZPass Alert: You have an overdue toll balance of $11.80. Avoid a $250 administrative penalty and vehicle registration hold by settling your balance today: http://ezpass-invoice-settle.net
+0066 | LEGIT | Toll Road / Renewal | TxDMV Renewal Notice: Your vehicle registration sticker expires at the end of this month. You can renew online easily at TxDMV.gov or in person at your county tax office.
+0067 | SCAM | Charity / Fake Police | Fraternal Order of Police Fundraiser: We are calling seniors in your area to raise money for injured officers. Donate $100 over the phone right now and we'll mail you a windshield sticker that prevents speeding tickets!
+0068 | LEGIT | Pharmacy | Walgreens Pharmacy: Refill reminder for ATORVASTATIN. Reply REFILL to have this prescription filled, or call your local pharmacy for assistance.
+0069 | SCAM | Tech Support / Antivirus | Norton LifeLock: Your annual protection plan has been auto-debited for $449.50 from your checking account. To dispute this charge and get an immediate refund, call 1-888-555-0195.
+0070 | LEGIT | Tech Support | Norton: Your Norton 360 subscription is set to renew automatically in 30 days. No action is needed to keep your devices protected. Visit my.norton.com to manage preferences.
+0071 | SCAM | Payment App | Venmo Security: Someone tried to withdraw $900 from your Venmo balance. If this was not you, reply with the 6-digit code we just sent you so our agent can block the withdrawal.
+0072 | LEGIT | Payment App | Venmo: You paid Sarah Jenkins $25.00 for "Lunch". View transaction details in the Venmo app.
+0073 | SCAM | Legal / Subpoena | LEGAL COURIER NOTICE: We attempted to serve you certified court documents today at your residence. You must call the Arbitration Office at 1-866-555-0174 before 4 PM to avoid default judgment.
+0074 | LEGIT | Library | Houston Public Library: Your hold on "The Thursday Murder Club" (Large Print) is ready for pickup at the Heights Branch. It will be held for you until Dec 12.
+0075 | SCAM | Investment / Gold | URGENT RETIREMENT WARNING: The US Dollar is collapsing next month! Protect your 401(k) and IRA by converting your savings into physical silver coins today. Call 1-800-555-0151 for a free rush kit!
+0076 | LEGIT | Financial / Dividend | Fidelity Investments: A dividend payment of $142.80 has been reinvested in your brokerage account. Log in at fidelity.com to view your confirmation statement.
+0077 | SCAM | Streaming / Cable | DirecTV Billing: Due to a system error, you are eligible for a 50% discount on your cable bill for 2 years! Call 1-855-555-0138 and pay 6 months upfront using eBay gift cards to lock in this rate.
+0078 | LEGIT | Telecom / Billing | AT&T Free Msg: Your monthly wireless bill of $55.00 is ready to view at att.com/myatt. AutoPay will process your payment on Dec 15.
+0079 | SCAM | Verification Code Theft | Hi, I'm trying to buy your patio furniture listed on Facebook Marketplace. Before I drive over, I need to make sure you're a real person. I sent a Google Voice code to your phone, can you send it to me?
+0080 | LEGIT | Retail / Receipt | Home Depot: Thank you for shopping with us! Your e-receipt for your purchase on Dec 4 has been sent to your email address on file.
+0081 | SCAM | Tech Support | WARNING: Trojan.Spyware detected on your Android phone! Your banking passwords are being uploaded. Tap here to clean your device immediately: http://android-virus-cleaner-pro.com
+0082 | LEGIT | Tech Support | Google: Your Google Account recovery email was recently updated. If you made this change, you don't need to do anything. If not, visit myaccount.google.com/security.
+0083 | SCAM | Family Emergency | Grandma, please help me! I'm in Mexico with friends and lost my wallet and passport. I can't get on the plane home unless I pay a $950 airport fee. Can you send money via Western Union right now?
+0084 | LEGIT | Family | Happy Birthday Grandpa!! Hope you have the most wonderful day. Can't wait to celebrate with you and bring over your favorite lemon cake this weekend!
+0085 | SCAM | Government / Grant | Federal Senior Housing Grant: You have been approved for a $9,500 home repair grant that never needs to be repaid! Pay a $199 processing fee today to release your funds: http://fed-senior-grants.org
+0086 | LEGIT | Government / Weather | NWS Houston: A Freeze Warning is in effect from midnight tonight until 9:00 AM tomorrow. Remember to protect outdoor pipes, pets, and tender plants.
+0087 | SCAM | Medicare / Genetic Testing | MEDICARE CANCER SCREENING: Get a free at-home DNA cheek swab test to check for hereditary cancer! Fully covered by Medicare. Call 1-877-555-0119 with your Medicare card ready!
+0088 | LEGIT | Healthcare / Lab | Quest Diagnostics: Your recent lab test results are now ready to view. Sign in to your MyQuest account at questdiagnostics.com to review them with your doctor.
+0089 | SCAM | Bank / Fraud Alert | Capital One: Suspicious wire transfer of $3,400 initiated. If you did not authorize this, reply CANCEL and click http://capone-wire-stop.com to verify your online banking credentials.
+0090 | LEGIT | Bank / Statement | Capital One: Your Quicksilver card statement is ready. Your minimum payment of $35.00 is due on Dec 22. View your statement in the Capital One mobile app.
+0091 | SCAM | Package Delivery | UPS Delivery Notice: Your package #1Z999AA10123456784 is held at our local warehouse due to unpaid customs duty of $2.95. Pay online now to release: http://ups-customs-fee-pay.com
+0092 | LEGIT | Package Delivery | UPS My Choice: A package from L.L.Bean is scheduled to arrive tomorrow between 11:30 AM and 3:30 PM. No signature is required.
+0093 | SCAM | Social Security | SSA Cost of Living Dept: Your 2026 COLA increase of $185/month is pending approval. Call 1-844-555-0162 and confirm your mother's maiden name and bank account number to activate.
+0094 | LEGIT | Social Security | Social Security: Your Form SSA-1099 tax statement for the previous tax year is now available to download at ssa.gov/myaccount.
+0095 | SCAM | Sweepstakes | Reader's Digest Sweepstakes: You won $100,000! Our prize patrol is on the way to your house today, but you must first buy a $300 Green Dot MoneyPak card for insurance verification.
+0096 | LEGIT | Retail / Promotions | CVS ExtraCare: You have $4.00 in ExtraBucks Rewards expiring soon! Use them on your next purchase in-store or at CVS.com.
+0097 | SCAM | Utility Company | Solar Rebate Program: Seniors in Texas qualify for FREE solar panels installed at zero cost! Click here to enter your home address and electric account number: http://tx-free-solar-seniors.com
+0098 | LEGIT | Utility Company | Reliant Energy: Your weekly electricity usage summary is ready. You used 12% less energy this week compared to last week! Log in at reliant.com for details.
+0099 | SCAM | Wrong Number / Romance | Hello, is this the yoga instructor? Oh, I apologize, I must have saved the number wrong! You have such warm energy though. I am a widowed doctor living in London, can we chat on WhatsApp?
+0100 | LEGIT | Pet Care | VCA Animal Hospital: Reminder that Barnaby is due for his annual Rabies vaccination. Call us at 713-555-0188 to schedule his wellness visit.
+0101 | SCAM | Bank / Account Locked | PNC Bank Alert: Your online banking profile has been restricted due to outdated security questions. Update your profile within 24 hours to avoid account closure: http://pnc-security-update26.com
+0102 | LEGIT | Bank / Deposit | PNC Bank: A direct deposit of $1,842.00 has posted to your checking account. Log in to PNC Online Banking to view your updated balance.
+0103 | SCAM | Retail / Fake Order | Apple Store Receipt: Thank you for purchasing iPad Air ($799.00). This will appear on your Visa statement. If you did not authorize this order, call Apple Billing at 1-888-555-0104 immediately.
+0104 | LEGIT | Retail / Delivery | Target: Your order #882910482 has been delivered to your front porch! Thank you for shopping with Target.
+0105 | SCAM | Toll Road / DMV | NTTA Toll Enforcement: Final warning for unpaid toll road usage ($8.45). Failure to pay today will result in a court summons and $350 fine. Pay immediately: http://ntta-toll-enforcement.org
+0106 | LEGIT | Transportation | MetroLift Houston: Your paratransit ride for tomorrow at 8:45 AM is confirmed. Please be ready at your pickup location 10 minutes prior to your scheduled window.
+0107 | SCAM | Charity / Fake Veteran | Wounded Heroes Fund: Help disabled veterans this holiday season! Text HERO to 55921 to donate $25, or reply with your credit card number and expiration date for a one-time gift.
+0108 | LEGIT | Pharmacy | HEB Pharmacy: Your refill request for METFORMIN is in progress and will be ready for pickup after 2:00 PM today. Reply STOP to opt out of text alerts.
+0109 | SCAM | Tech Support / Refund | McAfee Total Protection: Your subscription auto-renewed today for $349.99. If you want to cancel and get your money back, call our billing support team at 1-800-555-0137 right now.
+0110 | LEGIT | Tech Support | Dell Support: Your warranty service request #4920184 has been closed. If you still need assistance with your desktop computer, visit dell.com/support.
+0111 | SCAM | Payment App | Zelle Fraud Prevention: A transfer of $750.00 to "Marcus Vance" is pending. If you did not authorize this, call 1-855-555-0189 immediately to cancel and verify your bank login.
+0112 | LEGIT | Payment App | Zelle: You received $40.00 from David Miller. The money has been deposited directly into your enrolled bank account.
+0113 | SCAM | Legal / Tax Lien | County Tax Assessor: A property tax lien has been placed on your home due to an unpaid balance of $1,120. Call 1-832-555-0140 within 2 hours to prevent foreclosure auction.
+0114 | LEGIT | Local Government | Harris County Clerk: Early voting for the upcoming local election begins Monday at 7:00 AM. Visit HarrisVotes.com to find your nearest polling location and view a sample ballot.
+0115 | SCAM | Investment / Crypto | Hello! I am a financial advisor specializing in senior wealth preservation. Our AI trading bot guarantees 18% monthly returns with zero risk. Message me to invest your savings today!
+0116 | LEGIT | Financial / Tax | Charles Schwab: Your Form 1099-DIV consolidated tax statement is now available online. Log in at schwab.com to view or download your document.
+0117 | SCAM | Streaming / TV | Amazon Prime Video: Your Prime membership was suspended due to invalid billing details. Re-enter your credit card information now to keep watching: http://prime-billing-fix2026.com
+0118 | LEGIT | Telecom / Service | Comcast Xfinity: Good news! Maintenance in your neighborhood is complete and your internet and cable services have been fully restored.
+0119 | SCAM | Verification Code Theft | Hello, I'm with Microsoft Security checking your computer health. To verify your identity, please read me the 6-digit code that was just texted to your cell phone.
+0120 | LEGIT | Retail / Membership | Costco Wholesale: Your Executive Membership 2% Reward certificate was mailed with your annual renewal notice. Visit Costco.com for details.
+0121 | SCAM | Tech Support | HP Printer Support: Your printer is offline due to an expired driver license. Call 1-888-555-0158 now and let our technician remotely access your computer to fix it for $199.
+0122 | LEGIT | Tech Support | HP Smart: Your Instant Ink cartridge shipment is on the way! Expected delivery is within 3 to 5 business days.
+0123 | SCAM | Family Emergency | Hi Nana, I lost my phone at the mall and I'm texting from a friend's number. My car got towed and I need $450 cash to get it out before they close. Can you send money via CashApp to $TowYardHelp99?
+0124 | LEGIT | Family | Hi Mom, just checking in! Dad and I are going to the hardware store, do you need us to grab anything for your garden while we're out?
+0125 | SCAM | Government / Census | U.S. Census Bureau Mandatory Survey: You have been selected for a mandatory senior income audit. Failure to submit your bank balances at http://us-census-audit-26.com will result in a $5,000 fine.
+0126 | LEGIT | Government / Parks | National Park Service: Your Senior Lifetime Pass order has been processed and will arrive via USPS within 10 business days. Enjoy America's national parks!
+0127 | SCAM | Medicare / Refund | Medicare Overpayment Dept: You overpaid your Part B premiums last year and are owed a $640 refund! Call 1-866-555-0122 with your checking account number so we can deposit it today.
+0128 | LEGIT | Healthcare / Appointment | Memorial Hermann: Reminder of your physical therapy appointment tomorrow at 1:15 PM. Please arrive 15 minutes early and bring your photo ID and insurance card.
+0129 | SCAM | Bank / Fraud Alert | Truist Bank Alert: Your account was accessed from a new device in Russia. Click here immediately to freeze your funds and enter your ATM PIN: http://truist-freeze-account.net
+0130 | LEGIT | Bank / Alert | Truist Alert: Your checking account balance has fallen below your set alert threshold of $500.00. Log in to the Truist mobile app to view recent transactions.
+0131 | SCAM | Package Delivery | DHL Express: Your international parcel is detained at customs. Pay a $4.10 clearance fee within 12 hours or the package will be destroyed: http://dhl-parcel-release26.com
+0132 | LEGIT | Package Delivery | Amazon: Your driver is 4 stops away with your package! View live map tracking in the Amazon app.
+0133 | SCAM | Social Security | SOCIAL SECURITY OVERPAYMENT: Our records show you were overpaid $4,200 in benefits. You must return this amount today via Bitcoin ATM or your monthly checks will stop. Call 1-800-555-0198.
+0134 | LEGIT | Social Security | Social Security Administration: Direct deposit payments for beneficiaries born between the 1st and 10th of the month are issued on the second Wednesday of each month.
+0135 | SCAM | Sweepstakes | HGTV Dream Home Giveaway: Congrats! Your email won our $50,000 cash runner-up prize! Reply with your full name, address, and SSN so we can prepare your tax forms and mail your check.
+0136 | LEGIT | Retail / Loyalty | Kohl's: You earned $10 in Kohl's Cash! Redeemable in-store and online starting tomorrow through Dec 15.
+0137 | SCAM | Utility Company | CenterPoint Energy Refund: You were overbilled on your winter gas usage! Claim your $135.00 credit right now by entering your debit card details here: http://centerpoint-rebate-claim.com
+0138 | LEGIT | Utility Company | City of Houston Water: Your monthly water and wastewater bill is now available online. Log in at houstontx.gov to view your statement.
+0139 | SCAM | Wrong Number / Romance | Hi Mark, I brought the wine for tonight! Oh, I am so sorry, wrong number! Haha, how embarrassing. You sound like a nice person though. I'm Elena, a fashion designer in NY. What is your name?
+0140 | LEGIT | Service Appointment | Discount Tire: Your appointment for tire rotation and balance is confirmed for Friday at 10:00 AM at 4500 Westheimer Rd.
+0141 | SCAM | Bank / Phishing | USAA Security Alert: Your military member profile requires immediate re-verification. Click here and enter your PIN and password to prevent account lock: http://usaa-member-verify.org
+0142 | LEGIT | Bank / Security | USAA: A new debit card has been mailed to your address on file. Once received, you can activate it easily in the USAA Mobile App.
+0143 | SCAM | Retail / Fake Order | Best Buy Invoice: Thank you for buying a Sony 75-inch 4K TV ($1,499.99). Payment will be drafted in 2 hours. To cancel this order, call 1-888-555-0149 immediately.
+0144 | LEGIT | Retail / Delivery | Home Depot: Your appliance delivery of "Whirlpool Refrigerator" is scheduled for tomorrow between 8:00 AM and 12:00 PM. Our driver will call 30 minutes prior to arrival.
+0145 | SCAM | Toll Road / DMV | FasTrak Violation Notice: You drove in an express lane without a valid tag. Pay the $5.75 toll immediately to avoid a $175 DMV fine: http://fastrak-pay-violation.com
+0146 | LEGIT | Transportation | United Airlines: Flight UA1420 to Chicago is on time and scheduled to depart from Gate C14 at 2:15 PM. Have a pleasant flight!
+0147 | SCAM | Charity / Fake Disaster | Humane Society Emergency: Hundreds of senior dogs were rescued from a flood and need food today! Click http://humane-shelter-urgent.net to donate $30 with your checking account.
+0148 | LEGIT | Pharmacy | Costco Pharmacy: Your prescription is ready for pickup! Remember, you do not need to be a Costco member to use the pharmacy.
+0149 | SCAM | Tech Support / Refund | AT&T Loyalty Dept: Because you are a loyal senior customer, we are lowering your monthly bill by $40! Call 1-855-555-0171 and provide your account PIN and SSN to apply the discount.
+0150 | LEGIT | Telecom / Security | Verizon Msg: Your account password was changed. If you made this change, no action is needed. If you didn't, call 1-800-922-0204 immediately.
+0151 | SCAM | Payment App | CashApp Support: Your $500.00 Senior Relief Deposit is waiting! To unlock your funds, you must first send a $50 verification fee to $CashAppVerifyDept.
+0152 | LEGIT | Payment App | Apple Cash: You received $30.00 from Emily. The funds are now available in your Wallet app.
+0153 | SCAM | Legal / Warrant | Federal Marshals Office: Illegal packages containing drugs were seized at the border with your name and address on them. Call Agent Vance at 1-877-555-0130 immediately to clear your name before arrest.
+0154 | LEGIT | Local Government | Harris County Public Health: Free flu and COVID-19 vaccines are available for seniors this Saturday at the community center. Visit publichealth.harriscountytx.gov for hours.
+0155 | SCAM | Investment / Real Estate | Senior Passive Income Alert: Earn $3,500 every week from home with zero experience! Our automated real estate program is open to 5 retirees today. Reply YES for the link!
+0156 | LEGIT | Financial / Statement | T. Rowe Price: Your monthly account statement is now available. Sign in to your account at troweprice.com to view your portfolio.
+0157 | SCAM | Streaming / TV | Hulu Billing Alert: We could not process your monthly payment. Click here within 24 hours to update your card details or lose your saved shows: http://hulu-account-renew26.com
+0158 | LEGIT | Streaming / TV | Disney+: Welcome to Disney+! Your subscription has started. Manage your profile and billing settings anytime at disneyplus.com.
+0159 | SCAM | Verification Code Theft | Microsoft Support: We detected hackers on your Wi-Fi router. To block them, please tell me the 6-digit security code we just sent to your phone number.
+0160 | LEGIT | Retail / Membership | AARP: Your annual membership renewal is coming up next month. Visit aarp.org/renew to review your member benefits and discounts.
+0161 | SCAM | Tech Support | CRITICAL WINDOWS ERROR 0x80070005: Your hard drive is failing and all family photos will be erased in 10 minutes! Call Microsoft Certified Engineers at 1-800-555-0181 immediately!
+0162 | LEGIT | Tech Support | Apple: Your repair for iPhone 14 is complete and ready for pickup at the Apple Store Galleria. Bring a government-issued photo ID.
+0163 | SCAM | Family Emergency | Hi Grandpa, it's Tyler. I'm at the courthouse because I missed a traffic court date and they won't let me leave until I pay a $700 fine. Please don't tell Mom, can you get Target gift cards to pay it?
+0164 | LEGIT | Family | Hi Mom! Just letting you know the kids loved the books you sent them. We'll FaceTime you tomorrow afternoon after soccer practice!
+0165 | SCAM | Government / Unclaimed Money | State Comptroller Office: You have $3,240.00 in unclaimed inheritance funds! Pay a $89.00 notary fee online to release your check today: http://state-unclaimed-cash26.com
+0166 | LEGIT | Government / Benefits | Texas Health and Human Services: Your SNAP benefits renewal application has been received. You can check your application status anytime at YourTexasBenefits.com.
+0167 | SCAM | Medicare / Plan Change | Medicare Enrollment Center: Your current Medicare Advantage plan is being discontinued next week! Call 1-888-555-0167 immediately to avoid losing all hospital coverage.
+0168 | LEGIT | Healthcare / Portal | Houston Methodist: You have a new message from Dr. Ramirez's office in MyChart. Log in to your MyChart account to read your message.
+0169 | SCAM | Bank / Fraud Alert | Discover Card Security: Unusual charge of $699.00 at Best Buy. Reply 1 to approve or 2 to decline. If declining, click http://discover-fraud-cancel.org and enter your card CVV.
+0170 | LEGIT | Bank / Alert | Discover: Your payment of $150.00 was received. Thank you for being a valued cardmember!
+0171 | SCAM | Package Delivery | USPS Priority: Your package arrived at the local post office but has a damaged label. Confirm your address and pay $1.00 to complete delivery: http://usps-label-fix-online.com
+0172 | LEGIT | Package Delivery | USPS Informed Delivery: You have 2 mailpieces and 1 package arriving today. View images of your incoming mail at informeddelivery.usps.com.
+0173 | SCAM | Social Security | SSA Security Warning: Someone in El Paso used your Social Security Number to open 4 bank accounts! Call 1-866-555-0115 immediately to protect your retirement savings from seizure.
+0174 | LEGIT | Social Security | Social Security: Need to replace a lost Medicare or Social Security card? You can request a replacement online for free at ssa.gov.
+0175 | SCAM | Sweepstakes | Amazon Prime Day Senior Raffle: You won a brand new Apple iPad Pro! Claim your free prize before midnight by paying $14.95 for insured shipping: http://amazon-senior-raffle26.com
+0176 | LEGIT | Retail / Loyalty | Macy's: Star Rewards members get extra savings this weekend! Show your pass in the Macy's app at checkout.
+0177 | SCAM | Utility Company | PG&E Disconnection Alert: Your scheduled power shutoff is set for today at 4:00 PM due to a bounced check. Call 1-844-555-0193 now to make an emergency payment via Zelle.
+0178 | LEGIT | Utility Company | Atmos Energy: Your AutoPay payment of $78.30 is scheduled to draft from your bank account on Dec 20. No action is needed.
+0179 | SCAM | Wrong Number / Romance | Hey David, did you book the flight to Paris yet? Oh, oops! I think I entered the wrong phone number. You must be a lovely person though! I'm Sophia, a wine importer in Napa Valley. How are you?
+0180 | LEGIT | Service Appointment | Jiffy Lube: Thank you for visiting us today! Your next oil change is recommended at 68,500 miles or in 6 months.
+0181 | SCAM | Bank / Account Locked | American Express: Your Amex card has been locked for your security. Verify your card number, expiration date, and SSN here to unlock: http://amex-card-unlock26.com
+0182 | LEGIT | Bank / Security | American Express: A charge of $42.18 at Trader Joe's was approved on your Blue Cash Everyday card. View details in the Amex App.
+0183 | SCAM | Retail / Fake Order | PayPal Invoice: You have been billed $949.00 for "Norton Geek Squad 3-Year Protection". If you did not authorize this invoice, call 1-800-555-0143 immediately to cancel.
+0184 | LEGIT | Retail / Pickup | Lowe's: Your online order #4920184 is ready for pickup at the Customer Service desk inside the store. Bring a valid photo ID.
+0185 | SCAM | Toll Road / DMV | SunPass Alert: Your toll account has an unpaid balance of $4.85. Pay within 12 hours to avoid a $150 late penalty and license points: http://sunpass-toll-pay26.com
+0186 | LEGIT | Transportation | Southwest Airlines: Check-in is now open for your flight WN412 tomorrow at 11:20 AM! Check in on Southwest.com or the Southwest app to get your boarding pass.
+0187 | SCAM | Charity / Fake Shelter | St. Jude Children's Appeal: Help kids fighting cancer today! Reply with your credit card number or click http://stjude-urgent-give.net to make an emergency $50 donation.
+0188 | LEGIT | Pharmacy | Walgreens Pharmacy: Your prescription for METOPROLOL has been filled and is ready for pickup. Pharmacy drive-thru is open until 8:00 PM.
+0189 | SCAM | Tech Support / Refund | Roku Support: Your Roku streaming box warranty has expired and you will be charged $299.99 today unless you call our cancellation hotline at 1-888-555-0176 immediately!
+0190 | LEGIT | Tech Support | Roku: A new device was linked to your Roku account. If this was you, enjoy streaming! If not, visit my.roku.com to manage your linked devices.
+0191 | SCAM | Payment App | Zelle Security Alert: Your bank reported suspicious activity on your Zelle profile. Reply with the 6-digit verification code just texted to you to stop a $1,000 transfer.
+0192 | LEGIT | Payment App | Venmo: Your bank transfer of $120.00 has been initiated and will arrive in your checking account within 1 to 3 business days.
+0193 | SCAM | Legal / Tax Warrant | IRS Criminal Investigation: Final warning! Local police are dispatched to your address to execute an arrest warrant for tax evasion. Call 1-855-555-0124 immediately to settle via wire.
+0194 | LEGIT | Local Government | Harris County Appraisal District: Reminder that the deadline to file a residential homestead exemption is April 30. Forms are free at hcad.org.
+0195 | SCAM | Investment / Crypto | Exclusive Senior Crypto Club: Turn $5,000 of your retirement savings into $50,000 in just 14 days! Guaranteed by top Wall Street analysts. Reply JOIN for instant access!
+0196 | LEGIT | Financial / Account | Edward Jones: Your monthly account statement is ready to view in Online Access. Contact your financial advisor if you have any questions.
+0197 | SCAM | Streaming / TV | YouTube TV Billing: Your subscription payment failed. Update your credit card within 6 hours to keep your local channels: http://youtubetv-billing-fix.com
+0198 | LEGIT | Telecom / Billing | T-Mobile: Thank you for your payment of $60.00. Your next bill will be generated on the 18th of next month.
+0199 | SCAM | Verification Code Theft | Bank of America Fraud Dept: We are blocking a fraudulent charge on your account. Please read back the 6-digit one-time passcode we just sent to your phone to confirm your identity.
+0200 | LEGIT | Retail / Membership | AAA Texas: Your roadside assistance membership card has been renewed. Keep your digital card handy in the AAA Mobile app.
+0201 | SCAM | Tech Support | URGENT SAFARI WARNING: Your iPhone has been infected with 3 viruses from a website you visited! Tap here immediately to install Apple Antivirus: http://ios-virus-clean26.com
+0202 | LEGIT | Tech Support | Apple: Your iCloud storage is 85% full. You can manage your storage or upgrade your plan in Settings on your iPhone or iPad.
+0203 | SCAM | Family Emergency | Hi Grandma, it's me! I'm at the hospital in another state after a car accident. My phone is broken so I'm using a nurse's phone. I need $1,200 for emergency surgery copay. Can you buy Walmart gift cards?
+0204 | LEGIT | Family | Hi Dad! Just wanted to thank you again for fixing my leaky faucet yesterday. Everything is working great. Talk to you soon!
+0205 | SCAM | Government / Medicare | Federal Health Agency: Every senior born before 1965 is eligible for a $2,500 Flex Card for groceries and gas! Claim yours before spots run out: http://senior-flex-card26.org
+0206 | LEGIT | Government / Weather | City of Houston Alert: Heavy rain is forecast for this afternoon. Please avoid driving through flooded underpasses and high water areas.
+0207 | SCAM | Medicare / Back Brace | Medicare Pain Relief Hotline: Seniors! Get a free heating pad and knee brace shipped to your door at zero cost! Call 1-800-555-0153 and have your Medicare number ready.
+0208 | LEGIT | Healthcare / Insurance | Humana: Your monthly wellness newsletter is here! Check out tips for staying active this winter at Humana.com.
+0209 | SCAM | Bank / Fraud Alert | Navy Federal Credit Union: Alert! A charge of $980.00 at Apple Store was attempted. If this wasn't you, call 1-888-555-0184 immediately and provide your debit card PIN.
+0210 | LEGIT | Bank / Alert | Navy Federal: Your monthly checking statement is ready to view in the mobile app or at navyfederal.org.
+0211 | SCAM | Package Delivery | Amazon Delivery Alert: Our driver could not find your house today. Click here to confirm your street address and pay a $0.99 re-routing fee: http://amazon-reroute-parcel.net
+0212 | LEGIT | Package Delivery | UPS: Your package from QVC has been delivered! It was left inside your enclosed porch.
+0213 | SCAM | Social Security | SSA Benefit Suspension: Your Social Security checks are paused due to an incomplete annual address verification. Click here within 24 hours to resume payments: http://ssa-address-confirm.com
+0214 | LEGIT | Social Security | Social Security Administration: You can easily update your address or direct deposit information online anytime using your my Social Security account at ssa.gov.
+0215 | SCAM | Sweepstakes | Walmart Senior Appreciation: Congratulations! Your phone number won a $1,000 Walmart shopping spree! Click here and enter your bank details to receive your prize: http://walmart-senior-prize.com
+0216 | LEGIT | Retail / Pharmacy | CVS Pharmacy: Good news! Your doctor approved a refill for your prescription. It will be ready for pickup tomorrow after 10:00 AM.
+0217 | SCAM | Utility Company | Electric Utility Rebate: Texas seniors are owed a $210 energy credit! Click http://tx-energy-rebate26.com and enter your checking account routing number for direct deposit.
+0218 | LEGIT | Utility Company | CenterPoint Energy: Planned power maintenance in your neighborhood is scheduled for Tuesday from 9:00 AM to 11:00 AM. We apologize for any inconvenience.
+0219 | SCAM | Wrong Number / Romance | Hello Doctor, is my lab report ready? Oh, sorry, wrong number! How clumsy of me. You seem very polite though. I am a retired nurse living in Boston, do you like classical music?
+0220 | LEGIT | Medical Appointment | Kelsey-Seybold Clinic: Reminder of your annual wellness exam with Dr. Lee on Wednesday, Dec 10 at 2:00 PM. Reply 1 to confirm.
+0221 | SCAM | Bank / Account Locked | Regions Bank: Your debit card is temporarily frozen due to suspicious international activity. Unlock your card now by verifying your SSN here: http://regions-card-unlock.com
+0222 | LEGIT | Bank / Deposit | Regions Bank: Your mobile check deposit of $125.00 has been approved and funds are now available in your account.
+0223 | SCAM | Retail / Fake Order | eBay Security: Thank you for your winning bid of $1,350.00 on a Rolex Watch. Your PayPal account will be charged today. Call 1-877-555-0168 immediately if you did not place this bid.
+0224 | LEGIT | Retail / Order | eBay: Great news! Your item "Vintage Ceramic Teapot" has shipped via USPS. Track your order in the eBay app.
+0225 | SCAM | Toll Road / DMV | Illinois Tollway Final Notice: Unpaid toll of $7.20 detected. Pay immediately to avoid a $200 collection fee and license suspension: http://il-tollway-pay26.com
+0226 | LEGIT | Transportation | Amtrak: Your eTicket for Train #22 Texas Eagle tomorrow is ready. Please arrive at the station at least 30 minutes prior to departure.
+0227 | SCAM | Charity / Fake Disaster | Salvation Army Urgent Drive: Help homeless seniors stay warm this winter! Text WARM to 77412 or click http://salvation-winter-help.org to enter your debit card.
+0228 | LEGIT | Pharmacy | Walgreens Pharmacy: Your immunization record has been updated following your recent shingles vaccine. View records anytime in the Walgreens app.
+0229 | SCAM | Tech Support / Refund | SiriusXM Radio: Your lifetime subscription has expired and you will be billed $299.00 today. Call 1-800-555-0117 immediately to cancel and claim a refund.
+0230 | LEGIT | Retail / Service | SiriusXM: Thank you for renewing your annual Music & Entertainment plan! Your radio signal has been refreshed.
+0231 | SCAM | Payment App | PayPal Security: Your account is permanently limited due to policy violations. Upload a photo of your driver's license and credit card here to appeal: http://paypal-appeal-center26.com
+0232 | LEGIT | Payment App | PayPal: You sent $55.00 USD to "Austin Botanical Gardens". View your receipt in your PayPal account activity.
+0233 | SCAM | Legal / Subpoena | Process Server Alert: We have a civil complaint against you for an unpaid medical debt from 2018. Call 1-866-555-0146 within 1 hour to stop wage and Social Security garnishment.
+0234 | LEGIT | Library | Fort Bend County Libraries: Friendly reminder that 2 items checked out on your library card are due back in 3 days. You can renew them online at fortbend.lib.tx.us.
+0235 | SCAM | Investment / Gold | Gold IRA Alert: Protect your retirement nest egg from stock market crashes! Move your IRA into tax-free gold coins today. Call 1-888-555-0154 for a free $5,000 bonus!
+0236 | LEGIT | Financial / Dividend | Merrill Lynch: Your quarterly portfolio review is available online. Log in at ml.com to view your statements.
+0237 | SCAM | Streaming / TV | Spectrum Cable: Your promotional discount ended and your bill is increasing by $85/month! Call 1-855-555-0109 and pay 3 months upfront via gift card to keep your senior discount.
+0238 | LEGIT | Telecom / Service | Spectrum: Your payment of $89.99 has been received. Thank you for being a Spectrum customer!
+0239 | SCAM | Verification Code Theft | Social Security Fraud Dept: To verify that your account hasn't been hacked, please text back the 6-digit Google security code that just arrived on your phone.
+0240 | LEGIT | Retail / Membership | Sam's Club: Your Scan & Go receipt from today's visit is available in the Sam's Club app. You saved $18.20 with Instant Savings!
+0241 | SCAM | Tech Support | Dell Security Alert: Your computer's firewall is turned off and hackers are stealing your passwords! Call 1-800-555-0172 immediately for emergency remote repair.
+0242 | LEGIT | Tech Support | Microsoft: Your Microsoft 365 Family subscription was renewed for $99.99. Manage your subscription anytime at account.microsoft.com.
+0243 | SCAM | Family Emergency | Hi Grandma, it's Jordan. I'm in trouble at the airport because my baggage had an issue and I have to pay a $600 fine right now or miss my flight. Can you send money via Zelle? Please don't tell Mom!
+0244 | LEGIT | Family | Hi Grandma! We made it to the cabin safely. The weather is crisp and beautiful. We'll send you pictures of the lake later today!
+0245 | SCAM | Government / IRS | IRS Tax Refund Alert: You are eligible for a $1,150 tax rebate! Click here and enter your bank account and routing numbers to receive your money in 24 hours: http://irs-rebate-deposit26.com
+0246 | LEGIT | Government / Benefits | Medicare.gov: Your annual "Medicare & You" handbook is available to view or download online anytime at Medicare.gov.
+0247 | SCAM | Medicare / Urgent Care | Medicare Card Replacement: All paper and old plastic Medicare cards expire on Friday! Call 1-877-555-0136 immediately with your SSN and Medicare ID to order your mandatory microchip card.
+0248 | LEGIT | Healthcare / Pharmacy | Express Scripts: Your 90-day mail-order prescription has shipped via USPS and is expected to arrive within 3 to 5 business days.
+0249 | SCAM | Bank / Fraud Alert | TD Bank Security: A wire transfer of $2,100.00 is scheduled to leave your account. Reply STOP and click http://tdbank-wire-cancel.com to enter your login password and cancel.
+0250 | LEGIT | Bank / Alert | TD Bank: Your direct deposit has posted to your checking account. Log in to the TD Bank app to view your updated balance.
+0251 | SCAM | Package Delivery | USPS Delivery Issue: Your package is waiting at our distribution center but requires a $1.50 address correction fee. Pay here to schedule delivery: http://usps-redeliver-fee26.com
+0252 | LEGIT | Package Delivery | FedEx: Your package has been delivered! Left at front door. Thank you for choosing FedEx.
+0253 | SCAM | Social Security | SSA Legal Notice: A lawsuit has been filed against your Social Security Number. Your assets will be frozen unless you call Officer Baker at 1-844-555-0128 within 2 hours.
+0254 | LEGIT | Social Security | Social Security Administration: Remember to check your earnings record each year by signing in to your personal my Social Security account at ssa.gov.
+0255 | SCAM | Sweepstakes | Costco Senior Giveaway: Congrats! You were selected to receive a $500 Costco Gift Card! Pay $4.95 shipping with your credit card here to claim: http://costco-senior-gift26.com
+0256 | LEGIT | Retail / Loyalty | Safeway: Your weekly personalized deals are ready! Clip coupons in the Safeway app before you shop to save on groceries.
+0257 | SCAM | Utility Company | Water Utility Notice: Your water meter failed inspection and service will be shut off today unless you pay a $165.00 replacement deposit over the phone: 1-866-555-0191.
+0258 | LEGIT | Utility Company | Duke Energy: Thank you for enrolling in paperless billing! Your monthly statements will now be delivered to your email address on file.
+0259 | SCAM | Wrong Number / Romance | Hi Robert, are we still on for tennis tomorrow morning? Oh, excuse me, wrong number! Sorry to bother you. You seem very kind though. I'm Mei, an art dealer in San Francisco. How is your weekend going?
+0260 | LEGIT | Service Appointment | Firestone Complete Auto Care: Your vehicle inspection and brake service are complete! Your car is ready for pickup.
+0261 | SCAM | Bank / Account Locked | Fifth Third Bank: Unusual login detected from a foreign IP address. Your account is locked. Verify your identity immediately: http://53-bank-verify26.com
+0262 | LEGIT | Bank / Payment | Fifth Third Bank: Your credit card payment of $185.50 has posted to your account. Thank you!
+0263 | SCAM | Retail / Fake Order | Target Fraud Alert: Thank you for purchasing a Dyson Vacuum ($649.99) for store pickup in Miami, FL. If you didn't place this order, call 1-888-555-0113 immediately.
+0264 | LEGIT | Retail / Pickup | Walmart: Your pharmacy prescription and grocery order are both ready for pickup! Check in on the Walmart app when you arrive.
+0265 | SCAM | Toll Road / DMV | E-ZPass Urgent: Your account has an unpaid toll of $9.10. Settle immediately to prevent DMV registration suspension and a $225 fine: http://ezpass-dmv-hold26.com
+0266 | LEGIT | Transportation | Delta Air Lines: Gate change alert! Your flight DL892 now departs from Gate B22. Boarding begins at 3:10 PM.
+0267 | SCAM | Charity / Fake Disaster | Maui & California Relief: Seniors! Help families rebuild after devastating wildfires. Text HELP to 66812 or click http://wildfire-relief-give.net to enter your bank card.
+0268 | LEGIT | Pharmacy | Rite Aid Pharmacy: Your prescription refill is ready for pickup at your local Rite Aid store. Reply STOP to opt out.
+0269 | SCAM | Tech Support / Refund | Webroot Antivirus: Your 3-year security license auto-renewed for $389.00. To cancel and receive an immediate refund to your bank account, call 1-800-555-0164.
+0270 | LEGIT | Tech Support | Apple: Your AppleCare+ coverage for iPad Air is active. You can view your coverage details anytime at checkcoverage.apple.com.
+0271 | SCAM | Payment App | CashApp Fraud Dept: Someone tried to log into your CashApp from Texas. If this wasn't you, reply with the 6-digit security code we just sent you to block them.
+0272 | LEGIT | Payment App | Zelle: Your payment of $75.00 to "Green Thumb Lawn Care" has been completed.
+0273 | SCAM | Legal / Arrest Warrant | DEA Enforcement Notice: An illegal prescription order was intercepted using your name and address. Call Investigator Ross at 1-877-555-0141 immediately to avoid arrest.
+0274 | LEGIT | Local Government | City of Houston Solid Waste: Reminder that heavy trash and tree waste collection for your neighborhood begins tomorrow morning at 7:00 AM.
+0275 | SCAM | Investment / Crypto | Senior Wealth Alert: Turn your Social Security or pension into $10,000/month with our government-backed crypto platform! Zero risk, 100% guaranteed. Reply INFO to start!
+0276 | LEGIT | Financial / Account | Vanguard: Your automatic monthly investment of $250.00 has been processed. Log in at vanguard.com to view your transaction history.
+0277 | SCAM | Streaming / TV | Paramount+ Alert: Your membership payment was declined. Update your payment card within 12 hours or your account will be deleted: http://paramount-billing-fix.com
+0278 | LEGIT | Telecom / Service | AT&T: Your wireless upgrade order has shipped! Track your delivery status at att.com/orders.
+0279 | SCAM | Verification Code Theft | Amazon Security: We noticed a suspicious login on your account. To verify your identity and cancel a $900 order, please read back the 6-digit code we just texted you.
+0280 | LEGIT | Retail / Membership | Barnes & Noble: Your B&N Rewards membership saved you $12.40 today! View your rewards balance at bn.com.
+0281 | SCAM | Tech Support | CRITICAL APPLE ALERT: Your iPad is locked due to illegal browsing activity. Call Apple Cyber Security at 1-888-555-0131 within 30 minutes to pay a $299 unlock fee.
+0282 | LEGIT | Tech Support | Google: A new Chrome browser signed in to your Google Account. If this was you, no action is needed. Visit myaccount.google.com to review security activity.
+0283 | SCAM | Family Emergency | Hi Grandpa, it's me! I'm in trouble—my car broke down on the highway and the tow truck driver only takes gift cards. Can you get $300 in Visa gift cards and text me the numbers? Don't tell Mom!
+0284 | LEGIT | Family | Hi Grandma! I just got back from the grocery store and dropped off some fresh peaches on your porch. Hope you enjoy them!
+0285 | SCAM | Government / Stimulus | Medicare & SSA Bonus: Congress passed a $1,800 one-time bonus check for all seniors on Social Security! Claim yours here before Friday: http://senior-bonus-check26.org
+0286 | LEGIT | Government / Benefits | IRS.gov: You can check the status of your federal tax refund anytime using the "Where's My Refund?" tool at irs.gov/refunds.
+0287 | SCAM | Medicare / Hearing Aid | FREE MEDICARE HEARING AIDS: Seniors qualify for brand-new digital hearing aids covered 100% by Medicare! Call 1-800-555-0187 with your Medicare ID number to order today.
+0288 | LEGIT | Healthcare / Appointment | Mayo Clinic: Reminder of your follow-up consultation tomorrow at 9:30 AM. Please check in via the patient portal or at the front desk.
+0289 | SCAM | Bank / Fraud Alert | BMO Harris Alert: Your debit card was used for $740.00 at Target. If you did not make this purchase, click http://bmo-fraud-stop26.com and enter your PIN to block it.
+0290 | LEGIT | Bank / Security | Chase: For your security, we will never call, text, or email you to ask for your online banking password, PIN, or one-time verification code.
+0291 | SCAM | Package Delivery | UPS Notice: Your package could not be delivered because no one was home. Pay a $2.25 redelivery fee online to choose a new delivery time: http://ups-redeliver-now26.com
+0292 | LEGIT | Package Delivery | USPS: Your package was delivered in/at the mailbox at 2:14 PM today. Tracking #9400111899562019283999.
+0293 | SCAM | Social Security | SSA Fraud Warning: Your Social Security Number has been linked to money laundering in Arizona! Call 1-855-555-0156 immediately before federal agents freeze your bank accounts.
+0294 | LEGIT | Social Security | Social Security Administration: Direct deposit is the safest, fastest way to receive your monthly benefit payments. Manage your preferences at ssa.gov.
+0295 | SCAM | Sweepstakes | Home Depot Senior Giveaway: You won a $1,500 Home Depot Gift Card! Reply with your full name, date of birth, and mother's maiden name to claim your prize today!
+0296 | LEGIT | Retail / Loyalty | Publix: Your digital receipt from today's shopping trip is ready to view in your Club Publix account. Thank you for shopping with us!
+0297 | SCAM | Utility Company | Natural Gas Alert: A gas leak surcharge of $145.00 is past due on your account. Service will be shut off in 1 hour unless you call 1-844-555-0178 to pay immediately.
+0298 | LEGIT | Utility Company | Con Edison: Your monthly energy statement is ready. Log in to your account at coned.com to view your bill and usage history.
+0299 | SCAM | Wrong Number / Romance | Hi Jennifer, did you pick up the birthday cake? Oh, my apologies, I dialed the wrong number! You sound like a wonderful person though. I'm Alex, a retired pilot in Florida. How is your day?
+0300 | LEGIT | Service Appointment | AutoNation Service: Reminder that your vehicle is scheduled for routine maintenance tomorrow at 8:30 AM. Reply YES to confirm.
+0301 | SCAM | Bank / Account Locked | Huntington Bank: Your checking account has been suspended due to missing tax documents. Verify your SSN and online password here: http://huntington-tax-verify.com
+0302 | LEGIT | Bank / Deposit | Bank of America: Your Social Security direct deposit of $1,920.00 has posted to your checking account.
+0303 | SCAM | Retail / Fake Order | Costco Order Alert: Thank you for purchasing a Samsung 85-inch Smart TV ($1,799.99). This will be drafted today. Call 1-888-555-0196 immediately if you didn't order this!
+0304 | LEGIT | Retail / Delivery | Amazon: Your Subscribe & Save delivery containing "Multivitamins for Seniors" and "Paper Towels" will arrive tomorrow.
+0305 | SCAM | Toll Road / DMV | Peach Pass Violation: Unpaid toll invoice of $6.15. Pay within 24 hours to avoid a $180 penalty and vehicle registration hold: http://peachpass-toll-pay26.com
+0306 | LEGIT | Transportation | American Airlines: Your flight AA2104 is now boarding at Gate D12. Please have your boarding pass and photo ID ready.
+0307 | SCAM | Charity / Fake Veteran | Disabled Police & Veterans Fund: We are collecting donations for local heroes! Call 1-866-555-0152 or text GIVE to donate $50 via prepaid gift card today.
+0308 | LEGIT | Pharmacy | CVS Pharmacy: Your prescription for AMLODIPINE has 0 refills remaining. We have contacted your doctor to request a new prescription.
+0309 | SCAM | Tech Support / Refund | iCloud Storage Dept: Your iCloud photo backup failed and you will be billed $299.99 today unless you call Apple Billing at 1-800-555-0123 immediately!
+0310 | LEGIT | Tech Support | HP Support: Your printer firmware update was completed successfully. No further action is required.
+0311 | SCAM | Payment App | Venmo Fraud Alert: A payment of $825.00 to "Global Tech Services" is pending. If you didn't authorize this, call 1-877-555-0179 right now to cancel.
+0312 | LEGIT | Payment App | PayPal: You received a refund of $34.99 from "Chewy.com". The funds have been returned to your original payment method.
+0313 | SCAM | Legal / Jury Duty | Federal Court Clerk: You missed a mandatory grand jury summons today! A fine of $1,500 must be paid immediately via wire transfer to avoid arrest. Call 1-832-555-0188.
+0314 | LEGIT | Local Government | Harris County Flood Control: Sign up for free rainfall and bayou water level alerts at harriscountyfws.org.
+0315 | SCAM | Investment / Gold | Senior Retirement Protection: Inflation is destroying your savings! Move your 401(k) into physical gold coins today and receive $10,000 in free silver! Call 1-800-555-0145.
+0316 | LEGIT | Financial / Tax | Fidelity: Your annual tax reporting schedule is available online. Visit fidelity.com/tax to see when your forms will be ready.
+0317 | SCAM | Streaming / TV | Peacock TV Billing: Your payment method failed. Update your debit card within 12 hours to keep your account active: http://peacock-billing-update.com
+0318 | LEGIT | Telecom / Billing | Verizon: Your AutoPay payment of $65.00 was processed today. Thank you for being a Verizon customer!
+0319 | SCAM | Verification Code Theft | Google Security: Someone in another country is trying to delete your Gmail account! Text back the 6-digit verification code we just sent you so we can block them.
+0320 | LEGIT | Retail / Membership | AARP Rewards: You earned 500 points for completing a healthy living quiz! Redeem your points for gift cards and discounts at aarp.org/rewards.
+0321 | SCAM | Tech Support | WINDOWS DEFENDER WARNING: Your PC has been infected with Zeus Trojan! Call Microsoft Certified Helpdesk at 1-888-555-0161 immediately before your bank accounts are drained!
+0322 | LEGIT | Tech Support | Microsoft: Your security info replacement is complete. You can now use your updated phone number to sign in to your Microsoft account.
+0323 | SCAM | Family Emergency | Hi Nana, it's me! I'm at the police station because my friend had illegal stuff in his car and they arrested both of us. I need $2,000 for my lawyer right now. Can you get Best Buy gift cards?
+0324 | LEGIT | Family | Hi Grandpa! Just wanted to let you know I got the job! Thank you so much for helping me practice for the interview. Love you!
+0325 | SCAM | Government / IRS | IRS Final Demand: You owe $3,890 in back taxes. Federal agents will seize your home and Social Security checks today unless you call 1-855-555-0134 immediately!
+0326 | LEGIT | Government / Benefits | Medicare: Did you know Medicare covers an annual "Wellness" visit once every 12 months at no cost to you? Talk to your doctor to schedule yours.
+0327 | SCAM | Medicare / Diabetes | FREE DIABETIC SUPPLIES: Seniors with diabetes qualify for a free continuous glucose monitor covered 100% by Medicare! Call 1-800-555-0197 with your Medicare ID number ready!
+0328 | LEGIT | Healthcare / Portal | Baylor St. Luke's: Your appointment summary and doctor's notes from today's visit are now available in your patient portal.
+0329 | SCAM | Bank / Fraud Alert | KeyBank Security: Suspicious charge of $1,120.00 at Nordstrom. Reply NO to cancel, then click http://keybank-fraud-verify.com and enter your ATM PIN.
+0330 | LEGIT | Bank / Alert | Wells Fargo: Your checking account statement is now available online. Sign in to wellsfargo.com or the mobile app to view it.
+0331 | SCAM | Package Delivery | FedEx Alert: Your package is delayed due to an invalid zip code. Confirm your address and pay a $1.25 handling fee here: http://fedex-zip-confirm26.com
+0332 | LEGIT | Package Delivery | Amazon: Your package has been delivered! It was handed directly to a resident.
+0333 | SCAM | Social Security | SSA Urgent Alert: Your Social Security card was found in an abandoned vehicle at the border! Call Officer Grant at 1-844-555-0118 immediately to avoid criminal charges.
+0334 | LEGIT | Social Security | Social Security Administration: You can estimate your future retirement benefits online anytime using the Retirement Estimator at ssa.gov.
+0335 | SCAM | Sweepstakes | Target Senior Sweepstakes: Congratulations! You won a $750 Target Gift Card! Click here and enter your bank routing number to claim your cash equivalent: http://target-senior-win26.com
+0336 | LEGIT | Retail / Loyalty | Walgreens: Your prescription is ready, and you have $3 in Walgreens Cash rewards available to use at checkout!
+0337 | SCAM | Utility Company | Electric Company Warning: Your smart meter is malfunctioning and your power will be cut off in 30 minutes unless you pay a $195 technician fee over the phone: 1-866-555-0182.
+0338 | LEGIT | Utility Company | CenterPoint Energy: Severe weather is approaching our area. Report power outages anytime at centerpointenergy.com or by calling 713-207-2222.
+0339 | SCAM | Wrong Number / Romance | Hello, is this the catering company? Oh, I am so sorry, wrong number! How silly of me. You sound very kind though. I'm Victoria, an interior designer in Chicago. How are you today?
+0340 | LEGIT | Medical Appointment | Texas Eye Institute: Reminder of your eye exam with Dr. Chen on Thursday, Dec 11 at 10:00 AM. Please bring your current glasses and insurance card.
+0341 | SCAM | Bank / Account Locked | M&T Bank Alert: Your online banking access has been suspended for security reasons. Restore access immediately by verifying your SSN: http://mtbank-restore26.com
+0342 | LEGIT | Bank / Security | Chase: A new external bank account was linked to your Chase profile. If you authorized this, no action is needed.
+0343 | SCAM | Retail / Fake Order | Apple Billing: Thank you for purchasing an Apple Watch Ultra ($799.00). Payment will be drafted from your checking account today. Call 1-888-555-0126 to cancel.
+0344 | LEGIT | Retail / Pickup | Home Depot: Your curbside pickup order is ready! Park in a designated curbside spot and tap "I'm Here" in the Home Depot app.
+0345 | SCAM | Toll Road / DMV | Bay Area FasTrak: You have an unpaid toll invoice of $5.40. Failure to pay within 24 hours will result in a $160 late penalty: http://fastrak-invoice-pay26.com
+0346 | LEGIT | Transportation | United Airlines: Your checked bag has been loaded onto Flight UA1420! Track your bags in the United app.
+0347 | SCAM | Charity / Fake Shelter | ASPCA Emergency Rescue: Senior pets are in danger from winter storms! Click http://aspca-urgent-rescue.net to donate $40 right now with your debit card.
+0348 | LEGIT | Pharmacy | HEB Pharmacy: Your prescription for LOSARTAN is ready for pickup. Pharmacy hours today are 8:00 AM - 8:00 PM.
+0349 | SCAM | Tech Support / Refund | McAfee Billing Dept: Your annual security protection auto-renewed for $419.99. To cancel and get a full refund immediately, call 1-800-555-0159.
+0350 | LEGIT | Tech Support | Apple: Your Apple ID password was successfully reset. If you did not make this change, contact Apple Support immediately.
+0351 | SCAM | Payment App | Zelle Security: Someone tried to send $1,200 from your bank account via Zelle. Call 1-877-555-0194 immediately and read back your security code to stop the transfer!
+0352 | LEGIT | Payment App | Venmo: Michael paid you $50.00 for "Dinner". View details in the Venmo app.
+0353 | SCAM | Legal / Tax Warrant | IRS Enforcement Dept: A federal tax lien has been filed against your property. Call 1-855-555-0147 within 1 hour to pay via gift card or wire transfer to avoid seizure.
+0354 | LEGIT | Local Government | City of Houston 311: Water service maintenance in your area is complete. If you experience cloudy water, run your cold tap for 2 minutes until it clears.
+0355 | SCAM | Investment / Crypto | Guaranteed Senior Income: Turn $2,000 into $25,000 in 3 weeks with our government-approved crypto fund! Zero risk to your principal. Reply YES to speak with an advisor!
+0356 | LEGIT | Financial / Statement | Charles Schwab: Your monthly account statement is ready. Log in at schwab.com to review your balances and activity.
+0357 | SCAM | Streaming / TV | HBO Max Billing: Your subscription payment was declined. Update your credit card within 12 hours to avoid losing your account: http://hbomax-billing-fix.com
+0358 | LEGIT | Telecom / Service | T-Mobile: Your international roaming pass is active! Enjoy data and texting during your trip.
+0359 | SCAM | Verification Code Theft | Wells Fargo Fraud Dept: We are stopping an unauthorized wire transfer. Please text back the 6-digit security code just sent to your phone to confirm it's really you.
+0360 | LEGIT | Retail / Membership | Costco: Your Costco Shop Card balance is $45.20. Use it online at Costco.com or at any warehouse register.
+0361 | SCAM | Tech Support | APPLE SECURITY ALERT: 5 hackers are currently viewing your iPhone screen and banking apps! Call Apple Support at 1-888-555-0173 immediately to block them!
+0362 | LEGIT | Tech Support | Microsoft: Your Windows update is ready to install. Restart your computer at a convenient time to complete the security update.
+0363 | SCAM | Family Emergency | Hi Grandma, it's me! I'm at the courthouse because I got a speeding ticket and have an unpaid warrant. I need $900 cash right now so I don't go to jail. Can you get CVS gift cards?
+0364 | LEGIT | Family | Hi Mom! Just checking in to see how your physical therapy session went today. Give me a call whenever you're free!
+0365 | SCAM | Government / Grant | Senior Home Improvement Grant: You qualify for $12,000 in free government money for a new roof or windows! Click here to apply with your SSN: http://senior-roof-grant26.org
+0366 | LEGIT | Government / Parks | Texas Parks & Wildlife: Your annual state park pass has been renewed! Enjoy unlimited entry to over 80 Texas State Parks.
+0367 | SCAM | Medicare / Genetic Testing | MEDICARE HEART & CANCER TEST: Free at-home cheek swab kit for all seniors on Medicare! Call 1-800-555-0114 with your Medicare ID number to claim yours today.
+0368 | LEGIT | Healthcare / Lab | Labcorp: Your recent blood work results are ready to view in your Labcorp Patient portal. Log in at patient.labcorp.com.
+0369 | SCAM | Bank / Fraud Alert | Synchrony Bank: Unusual purchase of $580.00 at Lowe's. Reply NO to decline, then click http://synchrony-fraud-stop.com to enter your account password.
+0370 | LEGIT | Bank / Alert | Capital One: Your monthly statement is ready to view in the Capital One mobile app. Thank you for being a valued customer!
+0371 | SCAM | Package Delivery | USPS Parcel Hold: Your package cannot be delivered due to unpaid postage of $1.75. Pay here to release your item: http://usps-postage-due26.com
+0372 | LEGIT | Package Delivery | UPS My Choice: Your package from Macy's is out for delivery today! Expected delivery window is 1:30 PM - 5:30 PM.
+0373 | SCAM | Social Security | SSA Benefit Reduction: Due to budget cuts, your Social Security check will be reduced by 30% next month unless you verify your identity here: http://ssa-protect-benefits.com
+0374 | LEGIT | Social Security | Social Security Administration: Remember, Social Security will never call or text you asking for your Social Security Number or bank account details.
+0375 | SCAM | Sweepstakes | Kroger Senior Raffle: Congratulations! You won a $500 Kroger Grocery Gift Card! Click here and enter your credit card to pay $3.99 shipping: http://kroger-senior-win26.com
+0376 | LEGIT | Retail / Loyalty | Target Circle: You have $8.50 in Target Circle Rewards ready to redeem on your next trip!
+0377 | SCAM | Utility Company | Water Dept Shutoff: Your water bill is overdue by $142.00. Service will be disconnected today at 2:00 PM unless you call 1-844-555-0165 to pay immediately.
+0378 | LEGIT | Utility Company | Reliant Energy: Thank you for your payment of $124.60. Your next billing cycle begins tomorrow.
+0379 | SCAM | Wrong Number / Romance | Hi Michael, did you bring the golf clubs? Oh, excuse me, wrong number! How embarrassing. You sound like a very nice person though. I'm Grace, a retired pharmacist in Seattle. How are you?
+0380 | LEGIT | Service Appointment | Jiffy Lube: Reminder that your vehicle's state safety inspection expires at the end of this month. No appointment needed—stop by anytime!
+0381 | SCAM | Bank / Account Locked | Bank of the West: Your checking account has been frozen due to suspicious activity. Verify your PIN and SSN here to unlock: http://botw-account-unlock.com
+0382 | LEGIT | Bank / Deposit | Wells Fargo: A mobile check deposit of $80.00 has been credited to your checking account.
+0383 | SCAM | Retail / Fake Order | Best Buy Receipt: Thank you for purchasing an Apple MacBook Air ($1,299.00). Payment will be drafted today. Call 1-888-555-0157 immediately if you did not authorize this!
+0384 | LEGIT | Retail / Delivery | Walmart: Your delivery driver is on the way with your order! Track your delivery live in the Walmart app.
+0385 | SCAM | Toll Road / DMV | I-Pass Illinois Notice: Unpaid toll invoice of $8.10. Pay within 12 hours to avoid a $200 penalty and license suspension: http://ipass-toll-settle26.com
+0386 | LEGIT | Transportation | Southwest Airlines: Your flight WN819 is on time! Gate C4 opens for boarding in 45 minutes.
+0387 | SCAM | Charity / Fake Veteran | Veterans Relief Foundation: Help homeless veterans this winter! Reply with your debit card number or click http://vet-relief-donate.net to give $50 today.
+0388 | LEGIT | Pharmacy | Walgreens Pharmacy: Your prescription for GABAPENTIN is ready for pickup. Reply STOP to opt out of text reminders.
+0389 | SCAM | Tech Support / Refund | Norton Antivirus: Your 2-year protection plan auto-renewed for $379.99. To cancel and get a full refund immediately, call 1-800-555-0185.
+0390 | LEGIT | Tech Support | Dell Support: Your replacement battery has shipped via FedEx. Track your shipment at dell.com/orders.
+0391 | SCAM | Payment App | PayPal Fraud Dept: Someone tried to withdraw $750 from your PayPal balance. Call 1-877-555-0132 right now and read back your security code to block them!
+0392 | LEGIT | Payment App | Apple Cash: You sent $20.00 to Sarah. View transaction details in your Wallet app.
+0393 | SCAM | Legal / Arrest Warrant | Federal Court Marshal: You failed to appear as a witness in federal court today! A bench warrant has been issued. Call 1-832-555-0169 immediately to pay a fine and clear it.
+0394 | LEGIT | Local Government | Harris County Public Library: Our Winter Book Sale starts this Saturday at 10:00 AM! All proceeds support local library programs.
+0395 | SCAM | Investment / Gold | Gold IRA Warning: The stock market is about to crash! Protect your retirement savings by buying tax-free gold coins today. Call 1-800-555-0116 for a free investor kit!
+0396 | LEGIT | Financial / Dividend | Vanguard: Your quarterly dividend of $98.40 has been deposited into your settlement fund. Log in at vanguard.com for details.
+0397 | SCAM | Streaming / TV | Sling TV Billing: Your monthly payment failed. Update your payment card within 24 hours to keep your channels: http://slingtv-billing-fix.com
+0398 | LEGIT | Telecom / Billing | AT&T: Your monthly internet bill of $50.00 is ready to view at att.com. AutoPay is scheduled for Dec 24.
+0399 | SCAM | Verification Code Theft | Chase Security: We detected a suspicious login attempt on your account. Please text back the 6-digit verification code we just sent you so we can secure your profile.
+0400 | LEGIT | Retail / Membership | AAA: Your free annual battery check is available at any AAA Approved Auto Repair facility. Visit aaa.com to find a location near you.
+0401 | SCAM | Tech Support | CRITICAL MAC ERROR: Your MacBook has been infected with 4 viruses! Call Apple Security Engineers at 1-888-555-0142 immediately before your personal files are encrypted!
+0402 | LEGIT | Tech Support | Google: Your Google Drive storage plan (100 GB) was renewed for $19.99/year. Manage your plan anytime at one.google.com.
+0403 | SCAM | Family Emergency | Hi Grandpa, it's me! I'm at the clinic because I broke my wrist playing basketball and need $500 for the x-ray and cast before they treat me. Can you send money via CashApp? Don't tell Dad!
+0404 | LEGIT | Family | Hi Grandma! Just wanted to let you know we picked up the photos from the family reunion. I'll bring a set over to your house tomorrow afternoon!
+0405 | SCAM | Government / Stimulus | Social Security & IRS Relief: Seniors! Claim your unclaimed $1,600 inflation relief check today before the deadline: http://senior-inflation-check.org
+0406 | LEGIT | Government / Benefits | VA.gov: Reminder that you can refill your VA prescriptions online anytime using My HealtheVet at myhealth.va.gov.
+0407 | SCAM | Medicare / Back Brace | FREE MEDICARE PAIN RELIEF: Seniors with shoulder, back, or knee pain qualify for free orthopedic braces! Call 1-800-555-0175 with your Medicare number ready.
+0408 | LEGIT | Healthcare / Appointment | Houston Methodist: Reminder of your cardiology appointment with Dr. Patel on Friday, Dec 12 at 11:00 AM. Reply YES to confirm.
+0409 | SCAM | Bank / Fraud Alert | Citibank Alert: Your credit card was used for $920.00 at Best Buy. If this wasn't you, click http://citi-fraud-cancel26.com and enter your card CVV to block it.
+0410 | LEGIT | Bank / Security | Bank of America: Your monthly checking statement is ready to view in Mobile Banking or at bankofamerica.com.
+0411 | SCAM | Package Delivery | DHL Delivery Notice: Your package is held at our local facility due to an incomplete address. Update your address and pay $1.99 here: http://dhl-address-fix26.com
+0412 | LEGIT | Package Delivery | Amazon: Your package containing "Electric Heating Pad" is out for delivery today between 2:00 PM and 6:00 PM.
+0413 | SCAM | Social Security | SSA Suspension Alert: Your Social Security benefits will be suspended tomorrow due to suspicious bank activity in Florida! Call 1-855-555-0180 immediately to prevent freeze.
+0414 | LEGIT | Social Security | Social Security Administration: You can view your benefit verification letter anytime by signing in to your personal my Social Security account at ssa.gov.
+0415 | SCAM | Sweepstakes | Walgreens Senior Giveaway: Congratulations! You won a $500 Walgreens Gift Card! Click here and enter your checking account details to claim your prize: http://walgreens-senior-win.com
+0416 | LEGIT | Retail / Loyalty | Kroger: You earned 200 Fuel Points! Save 20 cents per gallon on your next fill-up at Kroger Fuel Centers.
+0417 | SCAM | Utility Company | Electric Utility Shutoff: Your electric meter reported an unpaid balance of $176.50. Power will be disconnected in 45 minutes unless you call 1-844-555-0120 to pay immediately.
+0418 | LEGIT | Utility Company | Texas Gas Service: Your monthly statement is ready to view online. Thank you for enrolling in AutoPay!
+0419 | SCAM | Wrong Number / Romance | Hi Susan, are we still meeting at the art museum today? Oh, excuse me, wrong number! How clumsy of me. You seem very kind though. I'm Daniel, a retired architect in Boston. How are you?
+0420 | LEGIT | Service Appointment | Discount Tire: Your new tires have arrived at our store! Call us at 713-555-0133 to schedule your installation appointment.
+0421 | SCAM | Bank / Account Locked | PNC Bank Security: Unusual login detected from a foreign device. Your account is locked. Verify your PIN and SSN here: http://pnc-account-unlock26.com
+0422 | LEGIT | Bank / Payment | Chase: Thank you for your credit card payment of $140.00. Your payment has been credited to your account.
+0423 | SCAM | Retail / Fake Order | Walmart Order Alert: Thank you for purchasing an Apple iPad Pro ($1,099.00) for delivery in New York. Call 1-888-555-0163 immediately if you did not place this order!
+0424 | LEGIT | Retail / Pickup | Target: Your order is ready for pickup at the Guest Service desk! Bring your barcode in the Target app.
+0425 | SCAM | Toll Road / DMV | SunPass Florida Notice: Unpaid toll invoice of $4.60. Pay within 24 hours to avoid a $150 penalty and license suspension: http://sunpass-invoice-pay26.com
+0426 | LEGIT | Transportation | Delta Air Lines: Welcome aboard! Your flight DL410 to Atlanta is boarding soon at Gate A18.
+0427 | SCAM | Charity / Fake Disaster | Red Cross Flood Relief: Help families affected by severe flooding! Click http://redcross-flood-give.net to donate $35 right now with your debit card.
+0428 | LEGIT | Pharmacy | CVS Pharmacy: Your prescription for SIMVASTATIN is ready for pickup. Pharmacy drive-thru is open until 9:00 PM.
+0429 | SCAM | Tech Support / Refund | Geek Squad Renewal: Your 2-year computer protection plan auto-renewed for $369.99. To cancel and get a full refund immediately, call 1-800-555-0111.
+0430 | LEGIT | Tech Support | HP Smart: Your printer ink levels are low. Visit hpsmart.com to order genuine HP replacement cartridges.
+0431 | SCAM | Payment App | Zelle Fraud Prevention: Someone tried to send $950 from your bank account via Zelle. Call 1-877-555-0150 immediately and read back your security code to stop the transfer!
+0432 | LEGIT | Payment App | PayPal: You paid $45.00 USD to "City Botanical Gardens". View your receipt in your PayPal account.
+0433 | SCAM | Legal / Tax Warrant | IRS Tax Enforcement: Final warning! A federal arrest warrant has been issued for unpaid taxes. Call 1-855-555-0190 within 1 hour to pay via wire transfer to avoid custody.
+0434 | LEGIT | Local Government | City of Houston 311: Recycling collection in your neighborhood is scheduled for tomorrow morning. Please place your green bin at the curb by 7:00 AM.
+0435 | SCAM | Investment / Crypto | Senior Crypto Wealth: Turn $3,000 into $30,000 in 30 days with our AI crypto trading system! Zero risk, 100% guaranteed returns. Reply JOIN to get started!
+0436 | LEGIT | Financial / Statement | Fidelity Investments: Your quarterly retirement portfolio summary is ready. Log in at fidelity.com to review your account.
+0437 | SCAM | Streaming / TV | Netflix Billing Alert: Your monthly payment was declined. Update your credit card within 12 hours to avoid account deletion: http://netflix-card-update26.com
+0438 | LEGIT | Telecom / Service | Verizon: Your monthly bill is ready to view at verizon.com. Thank you for being a loyal customer!
+0439 | SCAM | Verification Code Theft | Bank of America Security: We detected a suspicious login attempt on your account. Please text back the 6-digit verification code we just sent you to confirm your identity.
+0440 | LEGIT | Retail / Membership | Sam's Club: Your annual membership renewal is coming up next month. Visit samsclub.com to manage your membership settings.
+0441 | SCAM | Tech Support | WINDOWS SECURITY WARNING: Your PC is infected with spyware stealing your bank passwords! Call Microsoft Certified Technicians at 1-888-555-0186 immediately!
+0442 | LEGIT | Tech Support | Apple: Your iCloud backup was completed successfully. Your photos and contacts are safely backed up.
+0443 | SCAM | Family Emergency | Hi Nana, it's me! I'm at the repair shop because my car broke down on the way to work and I need $400 for a new alternator right now. Can you get Target gift cards? Don't tell Mom!
+0444 | LEGIT | Family | Hi Dad! Just wanted to let you know the grandkids drew pictures for you and we'll bring them over when we visit on Sunday!
+0445 | SCAM | Government / Grant | Federal Senior Energy Grant: You qualify for $4,500 in free government money to pay your electric and gas bills! Apply here with your SSN: http://senior-energy-grant26.org
+0446 | LEGIT | Government / Weather | NWS Houston: A Heat Advisory is in effect tomorrow from 12:00 PM to 7:00 PM. Stay hydrated and limit outdoor activities during peak heat.
+0447 | SCAM | Medicare / Hearing Aid | FREE MEDICARE HEARING AIDS: Seniors qualify for rechargeable digital hearing aids covered 100% by Medicare! Call 1-800-555-0139 with your Medicare ID number ready.
+0448 | LEGIT | Healthcare / Lab | Quest Diagnostics: Reminder of your lab appointment tomorrow at 8:30 AM. Remember to fast for 8 hours prior to your blood draw.
+0449 | SCAM | Bank / Fraud Alert | Capital One Security: Unusual charge of $840.00 at Walmart. Reply NO to decline, then click http://capone-fraud-verify26.com to enter your account password.
+0450 | LEGIT | Bank / Alert | Discover: Your payment of $110.00 has posted to your Discover card account. Thank you!
+0451 | SCAM | Package Delivery | USPS Delivery Alert: Your package cannot be delivered due to an invalid street number. Confirm your address and pay $1.35 here: http://usps-street-fix26.com
+0452 | LEGIT | Package Delivery | FedEx: Your package from L.L.Bean is out for delivery today! Expected delivery window is 10:00 AM - 2:00 PM.
+0453 | SCAM | Social Security | SSA Legal Alert: Your Social Security Number was used to rent a vehicle involved in a crime! Call Officer Davis at 1-844-555-0170 immediately to clear your name.
+0454 | LEGIT | Social Security | Social Security Administration: You can sign up for email or text alerts when new notices are available in your my Social Security account at ssa.gov.
+0455 | SCAM | Sweepstakes | Publix Senior Giveaway: Congratulations! You won a $500 Publix Grocery Gift Card! Click here and enter your credit card to pay $2.99 shipping: http://publix-senior-win26.com
+0456 | LEGIT | Retail / Loyalty | CVS ExtraCare: Your prescription is ready, and you have $5.00 in ExtraBucks Rewards waiting in your account!
+0457 | SCAM | Utility Company | Gas Utility Shutoff: Your natural gas bill is overdue by $138.00. Service will be disconnected today at 3:00 PM unless you call 1-866-555-0148 to pay immediately.
+0458 | LEGIT | Utility Company | CenterPoint Energy: Thank you for your payment of $94.20. Your current account balance is $0.00.
+0459 | SCAM | Wrong Number / Romance | Hi David, did you pick up the wine for dinner? Oh, excuse me, wrong number! How embarrassing. You sound like a very kind person though. I'm Claire, a retired teacher in Oregon. How are you?
+0460 | LEGIT | Service Appointment | Firestone Complete Auto Care: Reminder that your vehicle is scheduled for an alignment and oil change tomorrow at 9:00 AM.
+0461 | SCAM | Bank / Account Locked | US Bank Alert: Your checking account has been frozen due to suspicious activity. Verify your PIN and SSN here to unlock: http://usbank-account-unlock.com
+0462 | LEGIT | Bank / Deposit | Chase: A direct deposit of $1,750.00 has posted to your checking account.
+0463 | SCAM | Retail / Fake Order | Amazon Receipt: Thank you for purchasing a Sony PlayStation 5 ($549.00). Payment will be drafted today. Call 1-888-555-0105 immediately if you did not authorize this!
+0464 | LEGIT | Retail / Delivery | Target: Your Shipt delivery shopper has started shopping your order! You will be notified if any items need substitutions.
+0465 | SCAM | Toll Road / DMV | HCTRA EZ TAG Notice: Unpaid toll invoice of $5.80. Pay within 12 hours to avoid a $175 penalty and license suspension: http://hctra-toll-settle26.com
+0466 | LEGIT | Transportation | American Airlines: Your flight AA1108 to Dallas is on time! Gate B14 opens for boarding in 30 minutes.
+0467 | SCAM | Charity / Fake Veteran | Wounded Warriors Appeal: Help disabled veterans this month! Reply with your debit card number or click http://wounded-vet-donate.net to give $45 today.
+0468 | LEGIT | Pharmacy | Walgreens Pharmacy: Your prescription for OMEPRAZOLE is ready for pickup. Reply STOP to opt out of text alerts.
+0469 | SCAM | Tech Support / Refund | McAfee Total Protection: Your 2-year security plan auto-renewed for $399.00. To cancel and get a full refund immediately, call 1-800-555-0193.
+0470 | LEGIT | Tech Support | Microsoft: Your OneDrive storage is 75% full. Manage your files anytime at onedrive.live.com.
+0471 | SCAM | Payment App | Venmo Fraud Dept: Someone tried to withdraw $650 from your Venmo balance. Call 1-877-555-0110 right now and read back your security code to block them!
+0472 | LEGIT | Payment App | Zelle: You received $60.00 from Laura. The money has been deposited directly into your bank account.
+0473 | SCAM | Legal / Arrest Warrant | County Sheriff Dept: You failed to appear for jury duty today! A bench warrant has been issued. Call Sgt. Miller at 1-832-555-0127 immediately to pay a fine and clear it.
+0474 | LEGIT | Local Government | Harris County Public Health: Free blood pressure and diabetes screenings for seniors are available this Thursday at the neighborhood clinic.
+0475 | SCAM | Investment / Gold | Gold IRA Alert: Protect your retirement savings from inflation! Move your IRA into tax-free gold coins today. Call 1-800-555-0160 for a free $5,000 silver bonus!
+0476 | LEGIT | Financial / Dividend | Charles Schwab: Your quarterly dividend of $115.20 has been deposited into your brokerage account.
+0477 | SCAM | Streaming / TV | Disney+ Billing: Your monthly payment failed. Update your payment card within 24 hours to keep your account: http://disneyplus-billing-fix.com
+0478 | LEGIT | Telecom / Billing | AT&T: Your AutoPay payment of $70.00 was processed today. Thank you for being an AT&T customer!
+0479 | SCAM | Verification Code Theft | Wells Fargo Security: We detected a suspicious login attempt on your account. Please text back the 6-digit verification code we just sent you so we can secure your profile.
+0480 | LEGIT | Retail / Membership | Costco Wholesale: Your annual Executive Membership 2% Reward has been issued! Check your mail or visit the membership counter for details.
+0481 | SCAM | Tech Support | APPLE ICLOUD WARNING: Your iPhone is infected with spyware stealing your photos! Call Apple Security at 1-888-555-0119 immediately to block hackers!
+0482 | LEGIT | Tech Support | Google: Your Google Account password was changed. If you made this change, no action is needed.
+0483 | SCAM | Family Emergency | Hi Grandpa, it's me! I'm at the courthouse because I got a traffic ticket and need $650 cash right now so I don't go to jail. Can you get Walmart gift cards? Don't tell Mom!
+0484 | LEGIT | Family | Hi Mom! Just checking in to see if you need anything from the pharmacy before I head over to visit you this afternoon.
+0485 | SCAM | Government / Grant | Senior Housing Grant: You qualify for $8,500 in free government money for home repairs! Apply here with your SSN: http://senior-housing-grant26.org
+0486 | LEGIT | Government / Parks | National Park Service: Reminder that seniors aged 62 and older can get a lifetime pass to over 2,000 federal recreation sites at store.usgs.gov.
+0487 | SCAM | Medicare / Genetic Testing | MEDICARE DNA SCREENING: Free at-home cheek swab kit for all seniors on Medicare! Call 1-800-555-0155 with your Medicare ID number to claim yours today.
+0488 | LEGIT | Healthcare / Lab | Houston Methodist: Your recent lab results are ready to view in MyChart. Log in to your patient portal to review them.
+0489 | SCAM | Bank / Fraud Alert | Chase Security: Unusual purchase of $790.00 at Target. Reply NO to decline, then click http://chase-fraud-stop26.com to enter your account password.
+0490 | LEGIT | Bank / Alert | Bank of America: Your monthly statement is ready to view in the mobile app. Thank you for banking with us!
+0491 | SCAM | Package Delivery | UPS Parcel Hold: Your package cannot be delivered due to unpaid postage of $1.85. Pay here to release your item: http://ups-postage-due26.com
+0492 | LEGIT | Package Delivery | USPS Informed Delivery: Your package is out for delivery today! Expected arrival is between 11:00 AM and 3:00 PM.
+0493 | SCAM | Social Security | SSA Benefit Suspension: Your Social Security check will be suspended tomorrow unless you verify your identity here: http://ssa-verify-benefits26.com
+0494 | LEGIT | Social Security | Social Security Administration: Remember, Social Security will never threaten you or demand immediate payment over the phone.
+0495 | SCAM | Sweepstakes | Home Depot Senior Raffle: Congratulations! You won a $500 Home Depot Gift Card! Click here and enter your credit card to pay $3.95 shipping: http://homedepot-senior-win.com
+0496 | LEGIT | Retail / Loyalty | Walgreens: You have $7.00 in Walgreens Cash rewards ready to redeem on your next purchase!
+0497 | SCAM | Utility Company | Electric Dept Shutoff: Your electric bill is overdue by $156.00. Service will be disconnected today at 4:00 PM unless you call 1-844-555-0135 to pay immediately.
+0498 | LEGIT | Utility Company | Reliant Energy: Your monthly energy usage report is ready to view at reliant.com.
+0499 | SCAM | Wrong Number / Romance | Hi Mark, did you bring the tennis rackets? Oh, excuse me, wrong number! How embarrassing. You sound like a very nice person though. I'm Helen, a retired nurse in Seattle. How are you?
+0500 | LEGIT | Service Appointment | Jiffy Lube: Thank you for choosing Jiffy Lube! Your vehicle maintenance receipt has been emailed to you.
+0501 | SCAM | Tech Support | CRITICAL WINDOWS ALERT: Your computer's IP address has been compromised by hackers! Call Microsoft Security at 1-800-555-0201 immediately to prevent identity theft.
+0502 | LEGIT | Tech Support | Apple: Your Apple ID was used to sign in to FaceTime on a MacBook Pro. If this was you, you can disregard this message.
+0503 | SCAM | Family Emergency | Hi Grandma, it's me! I'm at the hospital in another city after a car crash and need $1,400 for emergency medical bills. Please don't tell Dad, can you send Apple gift cards?
+0504 | LEGIT | Family | Hi Grandma! Just wanted to let you know our flight landed on time. We'll give you a call tonight after dinner. Love you!
+0505 | SCAM | Government / IRS | IRS FINAL WARNING: You owe $4,120 in unpaid taxes. Federal marshals will arrest you today unless you call 1-888-555-0202 within 2 hours to pay via wire transfer.
+0506 | LEGIT | Government / IRS | IRS.gov: Remember, the IRS never initiates contact with taxpayers by email, text messages, or social media channels to request personal or financial information.
+0507 | SCAM | Medicare / Healthcare | Medicare Benefit Update: You qualify for a new 2026 microchip Medicare card with $1,200 in dental benefits! Reply with your Medicare ID and SSN to claim yours today.
+0508 | LEGIT | Medicare / Healthcare | Medicare.gov: Check out the official Medicare Plan Finder at Medicare.gov to compare health and drug plans in your area.
+0509 | SCAM | Bank / Fraud Alert | Wells Fargo Alert: Unauthorized charge of $910.00 at Best Buy. Reply NO to cancel, then click http://wf-fraud-cancel26.com to enter your debit card PIN.
+0510 | LEGIT | Bank / Security | Wells Fargo: Did you authorize a purchase of $45.20 at KROGER? Reply YES or NO. Never share your PIN or security codes with anyone.
+0511 | SCAM | Package Delivery | USPS Delivery Notice: Your package could not be delivered due to an invalid address. Update your details and pay a $0.45 redelivery fee here: http://usps-redeliver26.net
+0512 | LEGIT | Package Delivery | USPS Informed Delivery: Your package with tracking number 9400111899562019284111 is out for delivery today between 12:00 PM and 4:00 PM.
+0513 | SCAM | Social Security | SSA ALERT: Your Social Security Number has been suspended due to criminal activity in Texas! Call Officer Brooks at 1-877-555-0203 immediately before your benefits are frozen.
+0514 | LEGIT | Social Security | Social Security Administration: Your monthly benefit statement is ready. Sign in to your personal my Social Security account at ssa.gov to view it.
+0515 | SCAM | Sweepstakes | Publishers Clearing House: CONGRATULATIONS! You won $500,000 in our Senior Giveaway! Pay a $399 processing fee via Zelle today to release your prize check.
+0516 | LEGIT | Retail / Promotions | CVS Pharmacy: Thanks for being an ExtraCare member! You have $4 in ExtraBucks Rewards ready to use on your next purchase.
+0517 | SCAM | Utility Company | URGENT POWER SHUTOFF: Your electric bill is severely past due. Power will be disconnected in 30 minutes unless you call 1-866-555-0204 to pay over the phone.
+0518 | LEGIT | Utility Company | CenterPoint Energy: Your monthly statement for account ending in 8192 is ready. AutoPay will draft $108.50 on Dec 19.
+0519 | SCAM | Wrong Number / Romance | Hello, is this Dr. Miller? Oh, sorry, I must have the wrong number! You seem like a very kind person though. My name is Sophia, I live in California and love painting. Can we be friends?
+0520 | LEGIT | Medical Appointment | Reminder: You have an appointment with Dr. Miller at Oak Street Clinic tomorrow at 10:00 AM. Reply C to confirm or call 713-555-0205 to reschedule.
+0521 | SCAM | Bank / Account Locked | Chase Security: Your checking account is locked due to unusual login attempts. Verify your identity immediately to restore access: http://chase-login-restore26.org
+0522 | LEGIT | Bank / Statement | Chase: Your monthly checking statement is now available in the Chase Mobile app and at chase.com.
+0523 | SCAM | Retail / Fake Order | Amazon Fraud Alert: Thank you for ordering an Apple MacBook Pro ($1,999.00). This will be charged today. Call Amazon Billing at 1-888-555-0206 immediately if you didn't order this!
+0524 | LEGIT | Retail / Order Update | Amazon: Your package containing "Gardening Gloves and Pruning Shears" has shipped and will arrive Wednesday.
+0525 | SCAM | Toll Road / DMV | Texas DMV Notice: Unpaid toll invoice of $7.15. Failure to pay within 24 hours will result in a $120 late fee and license suspension: http://tx-dmv-tolls26.com
+0526 | LEGIT | Toll Road / Account | HCTRA: Your EZ TAG account was automatically replenished by $20.00 using your payment method on file. Visit hctra.org for details.
+0527 | SCAM | Charity / Phishing | Red Cross Disaster Relief: Help hurricane victims right now! Click http://redcross-urgent26.info to donate $50 using your credit card details.
+0528 | LEGIT | Pharmacy | Walgreens Pharmacy: Your prescription for ATORVASTATIN is ready for pickup at 4500 Main St. Reply STOP to unsubscribe.
+0529 | SCAM | Tech Support / Refund | Geek Squad Billing: Your 2-year antivirus subscription renewed for $399.99. Call our cancellation desk at 1-800-555-0207 within 24 hours for an immediate refund.
+0530 | LEGIT | Retail / Service | Best Buy: Your Geek Squad repair ticket #GS-88412 is complete and your laptop is ready for pickup at our store.
+0531 | SCAM | Payment App | PayPal Fraud Dept: You sent $650.00 USD to "CryptoExchange Ltd". Call 1-855-555-0208 immediately to stop this transfer before it clears!
+0532 | LEGIT | Payment App | PayPal: Security code: 719304. Use this code to complete your login. Never share this code with anyone.
+0533 | SCAM | Jury Duty / Legal | County Sheriff's Office: You missed federal jury duty today! A bench warrant has been issued. Call Sgt. Taylor at 1-832-555-0209 immediately to pay a fine and clear it.
+0534 | LEGIT | Local Government | City of Houston 311: Thank you for reporting a pothole (Request #26-005120). A street repair crew will inspect the area within 7 business days.
+0535 | SCAM | Investment / Crypto | Hi! My uncle is a Wall Street executive and shared an insider gold and crypto investment that doubles your retirement savings in 30 days. Message me to invest today!
+0536 | LEGIT | Financial / Retirement | Vanguard: Your quarterly retirement account summary is ready to view at vanguard.com.
+0537 | SCAM | Streaming Service | NETFLIX ALERT: Your monthly payment failed. Update your payment card within 12 hours to avoid permanent account deletion: http://netflix-update-help26.com
+0538 | LEGIT | Streaming Service | Netflix: Your monthly subscription of $15.49 was processed today. Manage your plan anytime at netflix.com/youraccount.
+0539 | SCAM | Verification Code Theft | URGENT NEIGHBOR ALERT: I found a lost dog with your phone number on the tag! To prove you're the owner, please text back the 6-digit Google code I just sent to your phone!
+0540 | LEGIT | Community App | Nextdoor Digest: Trending near you: "Community book swap this Saturday at the neighborhood clubhouse." View details in the Nextdoor app.
+0541 | SCAM | Tech Support | Apple Security Alert: Your iCloud was hacked and 25 photos were stolen! Call Apple Support at 1-844-555-0210 immediately to secure your iPhone.
+0542 | LEGIT | Tech Support | Apple: Your Apple ID was used to sign in to iCloud on an iPhone. If this was you, no action is needed.
+0543 | SCAM | Family Emergency | Hey Grandpa, I got into a minor car accident and broke my nose so I sound different. I'm at the clinic and need $850 for treatment. Please don't tell Dad, can you wire it?
+0544 | LEGIT | Family | Hey Grandpa, it's Emily! Are we still on for lunch tomorrow at noon? Let me know if you want me to pick you up!
+0545 | SCAM | Government / Stimulus | U.S. Treasury Dept: You have an unclaimed Senior Relief check of $1,500 waiting! Enter your bank routing number and SSN here: http://treasury-relief26.org
+0546 | LEGIT | Government / Benefits | Veterans Affairs: Your monthly disability compensation payment has been issued. Log in to VA.gov to view your benefit details.
+0547 | SCAM | Medicare / Medical Device | FREE MEDICARE BRACE: Seniors with back or knee pain qualify for a free orthopedic brace covered 100% by Medicare! Reply with your Medicare ID number to claim yours.
+0548 | LEGIT | Healthcare / Insurance | Blue Cross Blue Shield: Your Explanation of Benefits (EOB) for your recent visit is available in your member portal.
+0549 | SCAM | Bank / Fraud Alert | Bank of America: Your debit card was used in Miami, FL for $1,150.00. Call 1-888-555-0211 immediately and provide your 16-digit card number to reverse it.
+0550 | LEGIT | Bank / Security | Bank of America: A new payee was added to your Bill Pay profile. If you authorized this, no action is needed.
+0551 | SCAM | Package Delivery | FedEx Express: Delivery Attempted - Signature Required. Reschedule delivery and confirm your residential address at: http://fedex-parcel-help26.com
+0552 | LEGIT | Package Delivery | FedEx: Your shipment from Chewy.com is scheduled for delivery tomorrow by 8:00 PM. Track at fedex.com.
+0553 | SCAM | Social Security | SOCIAL SECURITY NOTICE: Verify your identity today to continue receiving monthly retirement deposits. Click here before 5 PM: http://ssa-verify2026.com
+0554 | LEGIT | Social Security | SSA: Social Security will never threaten to suspend your benefits or demand payment via gift cards or wire transfers.
+0555 | SCAM | Sweepstakes | Mega Millions Senior Winner! Your phone number won $500,000 in our annual charity draw! Call Claim Agent Davis at 1-876-555-0212 to arrange delivery.
+0556 | LEGIT | Retail / Loyalty | Kroger: You saved $16.20 with digital coupons on today's grocery trip! View your receipt in the Kroger app.
+0557 | SCAM | Utility Company | Water Dept Urgent: Your municipal water service will be shut off at 3:00 PM today due to an unpaid balance of $192.00. Call 1-855-555-0213 to pay immediately.
+0558 | LEGIT | Utility Company | Texas Gas Service: Thank you for your payment of $68.40. Your current balance is $0.00.
+0559 | SCAM | Wrong Number / Romance | Good morning! Are we still meeting for golf today? Oh, excuse me, wrong digit! You seem like a gentleman though. I am a retired architect in Seattle, how is your day?
+0560 | LEGIT | Service Appointment | Reminder: Your dental cleaning with Dr. Patel is scheduled for Tuesday at 9:30 AM. Reply YES to confirm.
+0561 | SCAM | Bank / Phishing | Citibank Security: Unusual activity on your Citi card. Restore access now by verifying your SSN and password at: http://citi-restore26.com
+0562 | LEGIT | Bank / Payment | Citi Alert: Thank you for your credit card payment of $225.00. Log in to citi.com for account details.
+0563 | SCAM | Retail / Fake Order | Walmart.com: Your order for an iPhone 16 Pro Max ($1,199.00) is confirmed. If you didn't place this order, call our fraud line at 1-800-555-0214 right away.
+0564 | LEGIT | Retail / Pickup | Walmart: Your grocery pickup order is ready! Check in using the Walmart app when you arrive at the store.
+0565 | SCAM | Toll Road / DMV | EZPass Alert: Overdue toll balance of $12.40. Avoid a $250 penalty and registration hold by settling today: http://ezpass-settle26.net
+0566 | LEGIT | Transportation | TxDMV Renewal Notice: Your vehicle registration expires at the end of this month. Renew online anytime at TxDMV.gov.
+0567 | SCAM | Charity / Fake Police | Fraternal Order of Police Fundraiser: Donate $100 over the phone right now and we'll mail you a windshield sticker that prevents speeding tickets! Call 1-844-555-0215.
+0568 | LEGIT | Pharmacy | CVS Pharmacy: Refill reminder for LISINOPRIL. Reply REFILL to have this prescription filled at your local store.
+0569 | SCAM | Tech Support / Antivirus | Norton LifeLock: Your annual plan auto-debited for $449.50 from your checking account. Call 1-888-555-0216 immediately to dispute and get a refund.
+0570 | LEGIT | Tech Support | Norton: Your Norton 360 subscription is set to renew automatically in 30 days. Visit my.norton.com to manage preferences.
+0571 | SCAM | Payment App | Venmo Security: Someone tried to withdraw $950 from your Venmo balance. Reply with the 6-digit code we just sent you so we can block the withdrawal!
+0572 | LEGIT | Payment App | Venmo: You paid Sarah Jenkins $30.00 for "Groceries". View transaction details in the Venmo app.
+0573 | SCAM | Legal / Subpoena | LEGAL COURIER NOTICE: We attempted to serve you court documents today. Call the Arbitration Office at 1-866-555-0217 before 4 PM to avoid default judgment.
+0574 | LEGIT | Library | Houston Public Library: Your hold on "The Lincoln Highway" (Large Print) is ready for pickup at your local branch.
+0575 | SCAM | Investment / Gold | URGENT RETIREMENT WARNING: Protect your 401(k) and IRA by converting your savings into physical silver coins today! Call 1-800-555-0218 for a free rush kit.
+0576 | LEGIT | Financial / Dividend | Fidelity Investments: A dividend payment of $154.10 has been reinvested in your brokerage account. Log in at fidelity.com for details.
+0577 | SCAM | Streaming / Cable | DirecTV Billing: You are eligible for a 50% senior discount on your cable bill! Call 1-855-555-0219 and pay 6 months upfront using gift cards to lock it in.
+0578 | LEGIT | Telecom / Billing | AT&T Free Msg: Your monthly wireless bill of $55.00 is ready to view at att.com/myatt.
+0579 | SCAM | Verification Code Theft | Hi, I'm trying to buy your table listed online. Before I drive over, I sent a Google Voice code to your phone to verify you're real—can you text it back to me?
+0580 | LEGIT | Retail / Receipt | Home Depot: Thank you for shopping with us! Your e-receipt from today's purchase has been emailed to you.
+0581 | SCAM | Tech Support | WARNING: Trojan.Spyware detected on your Android phone! Tap here to clean your device immediately: http://android-cleaner26.com
+0582 | LEGIT | Tech Support | Google: Your Google Account recovery phone number was updated. If you made this change, no action is needed.
+0583 | SCAM | Family Emergency | Grandma, please help me! I'm in Canada with friends and lost my wallet and passport. I need $900 for an emergency flight fee. Can you send money via Western Union?
+0584 | LEGIT | Family | Happy Birthday Grandma!! Hope you have a wonderful day. Can't wait to celebrate with you this weekend!
+0585 | SCAM | Government / Grant | Federal Senior Housing Grant: Approved for a $9,500 home repair grant! Pay a $199 processing fee today to release your funds: http://fed-grants26.org
+0586 | LEGIT | Government / Weather | NWS Houston: A Wind Advisory is in effect until 6:00 PM today. Please secure loose outdoor patio furniture.
+0587 | SCAM | Medicare / Genetic Testing | MEDICARE CANCER SCREENING: Free at-home DNA cheek swab test covered 100% by Medicare! Call 1-877-555-0220 with your Medicare card ready.
+0588 | LEGIT | Healthcare / Lab | Quest Diagnostics: Your recent lab results are ready to view in your MyQuest portal at questdiagnostics.com.
+0589 | SCAM | Bank / Fraud Alert | Capital One: Suspicious wire transfer of $3,200 initiated. Reply CANCEL and click http://capone-stop26.com to verify your online banking password.
+0590 | LEGIT | Bank / Statement | Capital One: Your credit card statement is ready to view in the Capital One mobile app.
+0591 | SCAM | Package Delivery | UPS Delivery Notice: Your package is held at our warehouse due to unpaid customs duty of $2.95. Pay online now to release: http://ups-duty26.com
+0592 | LEGIT | Package Delivery | UPS My Choice: A package from Lands' End is scheduled to arrive tomorrow between 12:00 PM and 4:00 PM.
+0593 | SCAM | Social Security | SSA Cost of Living Dept: Your 2026 COLA increase is pending approval. Call 1-844-555-0221 and confirm your bank account number to activate.
+0594 | LEGIT | Social Security | Social Security: Your Form SSA-1099 tax statement is available to download at ssa.gov/myaccount.
+0595 | SCAM | Sweepstakes | Reader's Digest Sweepstakes: You won $100,000! Buy a $300 Green Dot MoneyPak card today for prize insurance verification.
+0596 | LEGIT | Retail / Promotions | Walgreens: You have $5.00 in Walgreens Cash rewards expiring soon! Redeem them in-store or online.
+0597 | SCAM | Utility Company | Solar Rebate Program: Texas seniors qualify for FREE solar panels! Click here to enter your address and electric account number: http://tx-solar26.com
+0598 | LEGIT | Utility Company | Reliant Energy: Your weekly electricity usage summary is ready at reliant.com.
+0599 | SCAM | Wrong Number / Romance | Hello, is this the yoga studio? Oh, sorry, wrong number! You have warm energy though. I am a widowed doctor in London, can we chat?
+0600 | LEGIT | Pet Care | VCA Animal Hospital: Reminder that Max is due for his annual wellness exam. Call 713-555-0222 to schedule.
+0601 | SCAM | Bank / Account Locked | PNC Bank Alert: Your profile has been restricted due to outdated security info. Update within 24 hours: http://pnc-update26.com
+0602 | LEGIT | Bank / Deposit | PNC Bank: A direct deposit of $1,890.00 has posted to your checking account.
+0603 | SCAM | Retail / Fake Order | Apple Store Receipt: Thank you for purchasing iPad Air ($799.00). If you didn't authorize this order, call Apple Billing at 1-888-555-0223 immediately.
+0604 | LEGIT | Retail / Delivery | Target: Your order #991028471 has been delivered to your front porch!
+0605 | SCAM | Toll Road / DMV | NTTA Toll Enforcement: Final warning for unpaid toll ($8.45). Pay today to avoid a $350 fine: http://ntta-enforce26.org
+0606 | LEGIT | Transportation | MetroLift Houston: Your paratransit ride for tomorrow at 9:15 AM is confirmed.
+0607 | SCAM | Charity / Fake Veteran | Wounded Heroes Fund: Help disabled veterans! Reply with your credit card number and expiration date for a one-time $25 gift.
+0608 | LEGIT | Pharmacy | HEB Pharmacy: Your refill request for METFORMIN is ready for pickup today.
+0609 | SCAM | Tech Support / Refund | McAfee Protection: Your subscription renewed for $349.99. Call our billing team at 1-800-555-0224 right now for an immediate refund.
+0610 | LEGIT | Tech Support | Dell Support: Your warranty service request has been completed. Visit dell.com/support for assistance.
+0611 | SCAM | Payment App | Zelle Fraud Prevention: A transfer of $750.00 is pending. Call 1-855-555-0225 immediately to cancel and verify your bank login.
+0612 | LEGIT | Payment App | Zelle: You received $45.00 from David Miller. The funds are now in your bank account.
+0613 | SCAM | Legal / Tax Lien | County Tax Assessor: A property tax lien has been placed on your home. Call 1-832-555-0226 within 2 hours to prevent foreclosure.
+0614 | LEGIT | Local Government | Harris County Clerk: Early voting begins Monday at 7:00 AM. Visit HarrisVotes.com for locations.
+0615 | SCAM | Investment / Crypto | Senior Wealth Preservation: Our AI trading bot guarantees 18% monthly returns with zero risk! Message me to invest your savings today.
+0616 | LEGIT | Financial / Tax | Charles Schwab: Your Form 1099 consolidated tax statement is available online at schwab.com.
+0617 | SCAM | Streaming / TV | Amazon Prime Video: Your membership was suspended. Re-enter your credit card information now: http://prime-fix2026.com
+0618 | LEGIT | Telecom / Service | Comcast Xfinity: Maintenance in your area is complete and your internet service is restored.
+0619 | SCAM | Verification Code Theft | Microsoft Security: We detected hackers on your Wi-Fi. Please tell me the 6-digit security code we just texted to your phone.
+0620 | LEGIT | Retail / Membership | AARP: Your annual membership renewal is coming up next month. Visit aarp.org/renew to review benefits.
+0621 | SCAM | Tech Support | CRITICAL WINDOWS ERROR: Your hard drive is failing and photos will be erased in 10 minutes! Call 1-800-555-0227 immediately!
+0622 | LEGIT | Tech Support | Apple: Your iPhone repair is complete and ready for pickup at the Apple Store.
+0623 | SCAM | Family Emergency | Hi Grandpa, it's Tyler. I missed a traffic court date and need $700 for a fine before they let me leave. Can you get Target gift cards?
+0624 | LEGIT | Family | Hi Mom! The kids loved the books you sent. We'll call you tomorrow afternoon!
+0625 | SCAM | Government / Unclaimed Money | State Comptroller: You have $3,240.00 in unclaimed inheritance funds! Pay an $89.00 notary fee online to release your check: http://state-cash26.com
+0626 | LEGIT | Government / Benefits | Texas Health and Human Services: Your renewal application has been received. Check status at YourTexasBenefits.com.
+0627 | SCAM | Medicare / Plan Change | Medicare Enrollment Center: Your current Medicare plan is being discontinued! Call 1-888-555-0228 immediately to avoid losing coverage.
+0628 | LEGIT | Healthcare / Portal | Houston Methodist: You have a new message from Dr. Ramirez's office in MyChart.
+0629 | SCAM | Bank / Fraud Alert | Discover Security: Unusual charge of $699.00 at Best Buy. Click http://discover-cancel26.org and enter your card CVV to decline.
+0630 | LEGIT | Bank / Alert | Discover: Your payment of $150.00 was received. Thank you for being a cardmember!
+0631 | SCAM | Package Delivery | USPS Priority: Your package has a damaged label. Confirm your address and pay $1.00 to complete delivery: http://usps-fix26.com
+0632 | LEGIT | Package Delivery | USPS Informed Delivery: You have 3 mailpieces arriving today. View images at informeddelivery.usps.com.
+0633 | SCAM | Social Security | SSA Warning: Someone used your Social Security Number to open 4 bank accounts! Call 1-866-555-0229 immediately to protect your savings.
+0634 | LEGIT | Social Security | Social Security: You can request a replacement Social Security card online for free at ssa.gov.
+0635 | SCAM | Sweepstakes | Amazon Senior Raffle: You won a new Apple iPad Pro! Pay $14.95 for insured shipping here: http://amazon-raffle26.com
+0636 | LEGIT | Retail / Loyalty | Macy's: Star Rewards members get extra savings this weekend! Show your pass in the Macy's app.
+0637 | SCAM | Utility Company | PG&E Alert: Scheduled power shutoff today at 4:00 PM due to a bounced check. Call 1-844-555-0230 now to pay via Zelle.
+0638 | LEGIT | Utility Company | Atmos Energy: Your AutoPay payment of $78.30 is scheduled to draft on Dec 20.
+0639 | SCAM | Wrong Number / Romance | Hey David, did you book the flight yet? Oh, oops, wrong number! You seem like a lovely person though. I'm Sophia in Napa Valley, how are you?
+0640 | LEGIT | Service Appointment | Discount Tire: Your appointment for tire rotation is confirmed for Friday at 10:00 AM.
+0641 | SCAM | Bank / Account Locked | American Express: Your card has been locked. Verify your card number and SSN here to unlock: http://amex-unlock26.com
+0642 | LEGIT | Bank / Security | American Express: A charge of $42.18 at Trader Joe's was approved on your card.
+0643 | SCAM | Retail / Fake Order | PayPal Invoice: You were billed $949.00 for "Norton Geek Squad Protection". Call 1-800-555-0231 immediately to cancel.
+0644 | LEGIT | Retail / Pickup | Lowe's: Your online order is ready for pickup at the Customer Service desk inside the store.
+0645 | SCAM | Toll Road / DMV | FasTrak Violation: Unpaid toll of $5.75. Pay immediately to avoid a $175 DMV fine: http://fastrak-pay26.com
+0646 | LEGIT | Transportation | Southwest Airlines: Check-in is now open for your flight tomorrow! Check in on Southwest.com.
+0647 | SCAM | Charity / Fake Shelter | St. Jude Appeal: Help kids fighting cancer today! Reply with your credit card number or click http://stjude-give26.net to donate $50.
+0648 | LEGIT | Pharmacy | Walgreens Pharmacy: Your prescription for METOPROLOL is ready for pickup.
+0649 | SCAM | Tech Support / Refund | Roku Support: Your warranty expired and you will be billed $299.99 today unless you call 1-888-555-0232 immediately!
+0650 | LEGIT | Tech Support | Roku: A new device was linked to your Roku account. Visit my.roku.com to manage devices.
+0651 | SCAM | Payment App | Zelle Alert: Suspicious activity on your Zelle profile. Reply with the 6-digit verification code just texted to you to stop a $1,000 transfer.
+0652 | LEGIT | Payment App | Venmo: Your bank transfer of $120.00 will arrive in your checking account within 1 to 3 business days.
+0653 | SCAM | Legal / Tax Warrant | IRS Criminal Investigation: Local police are dispatched to your address for tax evasion. Call 1-855-555-0233 immediately to settle via wire.
+0654 | LEGIT | Local Government | Harris County Appraisal District: Reminder that homestead exemption forms are free at hcad.org.
+0655 | SCAM | Investment / Crypto | Exclusive Senior Crypto Club: Turn $5,000 into $50,000 in 14 days! Guaranteed by top analysts. Reply JOIN for access.
+0656 | LEGIT | Financial / Account | Edward Jones: Your monthly account statement is ready to view in Online Access.
+0657 | SCAM | Streaming / TV | YouTube TV Billing: Your payment failed. Update your credit card within 6 hours: http://youtubetv-fix26.com
+0658 | LEGIT | Telecom / Billing | T-Mobile: Thank you for your payment of $60.00. Your next bill generates next month.
+0659 | SCAM | Verification Code Theft | Bank of America Fraud Dept: Please read back the 6-digit one-time passcode we just sent to your phone to confirm your identity.
+0660 | LEGIT | Retail / Membership | AAA Texas: Your roadside assistance membership has been renewed. View your digital card in the AAA app.
+0661 | SCAM | Tech Support | URGENT SAFARI WARNING: Your iPhone has 3 viruses! Tap here immediately to install Apple Antivirus: http://ios-clean26.com
+0662 | LEGIT | Tech Support | Apple: Your iCloud storage is 85% full. Manage your storage in Settings on your iPhone.
+0663 | SCAM | Family Emergency | Hi Grandma, it's me! I'm at the hospital after a car accident and need $1,200 for emergency surgery copay. Can you buy Walmart gift cards?
+0664 | LEGIT | Family | Hi Dad! Thanks again for helping fix my leaky faucet yesterday. Talk to you soon!
+0665 | SCAM | Government / Medicare | Federal Health Agency: Seniors born before 1965 get a $2,500 Flex Card for groceries! Claim yours here: http://senior-flex26.org
+0666 | LEGIT | Government / Weather | City of Houston Alert: Heavy rain is forecast this afternoon. Avoid driving through high water.
+0667 | SCAM | Medicare / Back Brace | Medicare Pain Relief: Get a free heating pad and knee brace shipped to your door! Call 1-800-555-0234 with your Medicare number ready.
+0668 | LEGIT | Healthcare / Insurance | Humana: Check out tips for staying active this winter in your monthly wellness newsletter at Humana.com.
+0669 | SCAM | Bank / Fraud Alert | Navy Federal: Alert! Charge of $980.00 at Apple Store attempted. Call 1-888-555-0235 immediately and provide your debit card PIN.
+0670 | LEGIT | Bank / Alert | Navy Federal: Your monthly checking statement is ready to view in the mobile app.
+0671 | SCAM | Package Delivery | Amazon Delivery: Our driver could not find your house. Click here to confirm your address and pay $0.99: http://amazon-reroute26.net
+0672 | LEGIT | Package Delivery | UPS: Your package from QVC has been delivered! Left inside your enclosed porch.
+0673 | SCAM | Social Security | SSA Suspension: Your Social Security checks are paused due to incomplete address verification. Click here within 24 hours: http://ssa-confirm26.com
+0674 | LEGIT | Social Security | Social Security Administration: Update your address or direct deposit anytime at ssa.gov.
+0675 | SCAM | Sweepstakes | Walmart Senior Appreciation: You won a $1,000 Walmart shopping spree! Enter your bank details here to receive your prize: http://walmart-prize26.com
+0676 | LEGIT | Retail / Pharmacy | CVS Pharmacy: Your doctor approved a refill for your prescription. Ready for pickup tomorrow after 10:00 AM.
+0677 | SCAM | Utility Company | Electric Utility Rebate: Texas seniors are owed a $210 energy credit! Enter your checking routing number here: http://tx-rebate26.com
+0678 | LEGIT | Utility Company | CenterPoint Energy: Planned power maintenance in your area is scheduled for Tuesday from 9:00 AM to 11:00 AM.
+0679 | SCAM | Wrong Number / Romance | Hello Doctor, is my lab report ready? Oh, sorry, wrong number! You seem polite though. I am a retired nurse in Boston, how are you?
+0680 | LEGIT | Medical Appointment | Kelsey-Seybold Clinic: Reminder of your annual wellness exam with Dr. Lee on Wednesday at 2:00 PM.
+0681 | SCAM | Bank / Account Locked | Regions Bank: Your debit card is frozen due to international activity. Unlock now by verifying your SSN: http://regions-unlock26.com
+0682 | LEGIT | Bank / Deposit | Regions Bank: Your mobile check deposit of $125.00 has been approved and funds are available.
+0683 | SCAM | Retail / Fake Order | eBay Security: Thank you for your winning bid of $1,350.00 on a Rolex Watch. Call 1-877-555-0236 immediately if you did not place this bid.
+0684 | LEGIT | Retail / Order | eBay: Your item "Vintage Ceramic Teapot" has shipped via USPS. Track in the eBay app.
+0685 | SCAM | Toll Road / DMV | Illinois Tollway Notice: Unpaid toll of $7.20 detected. Pay immediately to avoid a $200 fee: http://il-tollway26.com
+0686 | LEGIT | Transportation | Amtrak: Your eTicket for Train #22 tomorrow is ready. Arrive 30 minutes prior to departure.
+0687 | SCAM | Charity / Fake Disaster | Salvation Army Urgent Drive: Help homeless seniors stay warm! Click http://salvation-help26.org to enter your debit card.
+0688 | LEGIT | Pharmacy | Walgreens Pharmacy: Your immunization record has been updated following your recent flu shot.
+0689 | SCAM | Tech Support / Refund | SiriusXM Radio: Your lifetime subscription expired and you will be billed $299.00 today. Call 1-800-555-0237 immediately to cancel.
+0690 | LEGIT | Retail / Service | SiriusXM: Thank you for renewing your annual Music & Entertainment plan!
+0691 | SCAM | Payment App | PayPal Security: Your account is limited. Upload a photo of your driver's license and credit card here: http://paypal-appeal26.com
+0692 | LEGIT | Payment App | PayPal: You sent $55.00 USD to "Austin Botanical Gardens". View receipt in your account.
+0693 | SCAM | Legal / Subpoena | Process Server Alert: Civil complaint against you for an unpaid debt. Call 1-866-555-0238 within 1 hour to stop Social Security garnishment.
+0694 | LEGIT | Library | Fort Bend County Libraries: Friendly reminder that 2 items on your library card are due back in 3 days.
+0695 | SCAM | Investment / Gold | Gold IRA Alert: Protect your retirement nest egg from market crashes! Move your IRA into gold coins today. Call 1-888-555-0239.
+0696 | LEGIT | Financial / Dividend | Merrill Lynch: Your quarterly portfolio review is available online at ml.com.
+0697 | SCAM | Streaming / TV | Spectrum Cable: Your bill is increasing by $85/month! Call 1-855-555-0240 and pay 3 months upfront via gift card to keep your senior discount.
+0698 | LEGIT | Telecom / Service | Spectrum: Your payment of $89.99 has been received. Thank you for being a customer!
+0699 | SCAM | Verification Code Theft | Social Security Fraud Dept: Please text back the 6-digit Google security code that just arrived on your phone to verify your account.
+0700 | LEGIT | Retail / Membership | Sam's Club: Your Scan & Go receipt from today's visit is available in the Sam's Club app.
+0701 | SCAM | Tech Support | Dell Security Alert: Your computer's firewall is off and hackers are stealing your passwords! Call 1-800-555-0241 immediately for remote repair.
+0702 | LEGIT | Tech Support | Microsoft: Your Microsoft 365 Family subscription was renewed for $99.99. Manage anytime at account.microsoft.com.
+0703 | SCAM | Family Emergency | Hi Grandma, it's Jordan. My car broke down on the highway and the tow truck only takes Zelle. Can you send $600? Please don't tell Mom!
+0704 | LEGIT | Family | Hi Grandma! We made it to the lake house safely. We'll send you pictures later today!
+0705 | SCAM | Government / IRS | IRS Tax Refund Alert: You are eligible for a $1,150 tax rebate! Enter your bank account and routing numbers here: http://irs-rebate26.com
+0706 | LEGIT | Government / Benefits | Medicare.gov: Your annual "Medicare & You" handbook is available to view online at Medicare.gov.
+0707 | SCAM | Medicare / Urgent Care | Medicare Card Replacement: All old Medicare cards expire Friday! Call 1-877-555-0242 immediately with your SSN to order your mandatory new card.
+0708 | LEGIT | Healthcare / Pharmacy | Express Scripts: Your 90-day mail-order prescription has shipped via USPS.
+0709 | SCAM | Bank / Fraud Alert | TD Bank Security: A wire transfer of $2,100.00 is scheduled to leave your account. Click http://tdbank-cancel26.com to enter your password and cancel.
+0710 | LEGIT | Bank / Alert | TD Bank: Your direct deposit has posted to your checking account. View balance in the TD Bank app.
+0711 | SCAM | Package Delivery | USPS Delivery Issue: Your package requires a $1.50 address correction fee. Pay here to schedule delivery: http://usps-fee26.com
+0712 | LEGIT | Package Delivery | FedEx: Your package has been delivered and left at your front door.
+0713 | SCAM | Social Security | SSA Legal Notice: A lawsuit has been filed against your Social Security Number. Call Officer Baker at 1-844-555-0243 within 2 hours.
+0714 | LEGIT | Social Security | Social Security Administration: Check your earnings record each year at ssa.gov.
+0715 | SCAM | Sweepstakes | Costco Senior Giveaway: You were selected to receive a $500 Costco Gift Card! Pay $4.95 shipping with your credit card here: http://costco-gift26.com
+0716 | LEGIT | Retail / Loyalty | Safeway: Your weekly personalized deals are ready! Clip coupons in the Safeway app before you shop.
+0717 | SCAM | Utility Company | Water Utility Notice: Your water meter failed inspection and service will be shut off today unless you pay $165.00 over the phone: 1-866-555-0244.
+0718 | LEGIT | Utility Company | Duke Energy: Thank you for enrolling in paperless billing!
+0719 | SCAM | Wrong Number / Romance | Hi Robert, are we still on for tennis tomorrow? Oh, wrong number! Sorry to bother you. I'm Mei in San Francisco, how is your weekend?
+0720 | LEGIT | Service Appointment | Firestone Complete Auto Care: Your vehicle inspection and brake service are complete and ready for pickup!
+0721 | SCAM | Bank / Account Locked | Fifth Third Bank: Unusual login detected from a foreign IP. Verify your PIN and SSN here: http://53-verify26.com
+0722 | LEGIT | Bank / Payment | Fifth Third Bank: Your credit card payment of $185.50 has posted to your account.
+0723 | SCAM | Retail / Fake Order | Target Fraud Alert: Thank you for purchasing a Dyson Vacuum ($649.99) in Miami, FL. Call 1-888-555-0245 immediately if you didn't order this.
+0724 | LEGIT | Retail / Pickup | Walmart: Your pharmacy prescription and grocery order are ready for pickup!
+0725 | SCAM | Toll Road / DMV | E-ZPass Urgent: Unpaid toll balance of $9.10. Settle immediately to prevent a $225 fine: http://ezpass-hold26.com
+0726 | LEGIT | Transportation | Delta Air Lines: Gate change alert! Your flight DL892 now departs from Gate B22.
+0727 | SCAM | Charity / Fake Disaster | Wildfires Relief: Help families rebuild! Click http://wildfire-give26.net to donate $50 using your bank card.
+0728 | LEGIT | Pharmacy | Rite Aid Pharmacy: Your prescription refill is ready for pickup at your local store.
+0729 | SCAM | Tech Support / Refund | Webroot Antivirus: Your 3-year security license auto-renewed for $389.00. Call 1-800-555-0246 immediately for an instant refund.
+0730 | LEGIT | Tech Support | Apple: Your AppleCare+ coverage for iPad Air is active. View details at checkcoverage.apple.com.
+0731 | SCAM | Payment App | CashApp Fraud Dept: Someone tried to log into your CashApp. Reply with the 6-digit security code we just sent you to block them.
+0732 | LEGIT | Payment App | Zelle: Your payment of $75.00 to "Green Thumb Lawn Care" has been completed.
+0733 | SCAM | Legal / Arrest Warrant | DEA Enforcement: An illegal prescription order was intercepted using your name. Call Investigator Ross at 1-877-555-0247 immediately.
+0734 | LEGIT | Local Government | City of Houston Solid Waste: Heavy trash collection for your neighborhood begins tomorrow at 7:00 AM.
+0735 | SCAM | Investment / Crypto | Senior Wealth Alert: Turn your pension into $10,000/month with our crypto platform! Zero risk. Reply INFO to start.
+0736 | LEGIT | Financial / Account | Vanguard: Your automatic monthly investment of $250.00 has been processed.
+0737 | SCAM | Streaming / TV | Paramount+ Alert: Your payment was declined. Update your payment card within 12 hours: http://paramount-fix26.com
+0738 | LEGIT | Telecom / Service | AT&T: Your wireless upgrade order has shipped! Track at att.com/orders.
+0739 | SCAM | Verification Code Theft | Amazon Security: To verify your identity and cancel a $900 order, please read back the 6-digit code we just texted you.
+0740 | LEGIT | Retail / Membership | Barnes & Noble: Your B&N Rewards saved you $12.40 today! View balance at bn.com.
+0741 | SCAM | Tech Support | CRITICAL APPLE ALERT: Your iPad is locked due to illegal browsing. Call 1-888-555-0248 within 30 minutes to pay a $299 unlock fee.
+0742 | LEGIT | Tech Support | Google: A new Chrome browser signed in to your Google Account. If this was you, no action is needed.
+0743 | SCAM | Family Emergency | Hi Grandpa, my car broke down and the tow driver only takes Visa gift cards. Can you get $300 in gift cards and text me the numbers?
+0744 | LEGIT | Family | Hi Grandma! I dropped off some fresh peaches on your porch earlier. Hope you enjoy them!
+0745 | SCAM | Government / Stimulus | Medicare & SSA Bonus: Congress passed a $1,800 bonus check for seniors! Claim yours here before Friday: http://senior-bonus26.org
+0746 | LEGIT | Government / Benefits | IRS.gov: Check the status of your federal tax refund anytime at irs.gov/refunds.
+0747 | SCAM | Medicare / Hearing Aid | FREE MEDICARE HEARING AIDS: Digital hearing aids covered 100% by Medicare! Call 1-800-555-0249 with your Medicare ID number to order.
+0748 | LEGIT | Healthcare / Appointment | Mayo Clinic: Reminder of your follow-up consultation tomorrow at 9:30 AM.
+0749 | SCAM | Bank / Fraud Alert | BMO Harris Alert: Debit card used for $740.00 at Target. Click http://bmo-stop26.com and enter your PIN to block it.
+0750 | LEGIT | Bank / Security | Chase: We will never call, text, or email you asking for your password, PIN, or verification code.
+0751 | SCAM | Package Delivery | UPS Notice: Package could not be delivered because no one was home. Pay a $2.25 redelivery fee online: http://ups-now26.com
+0752 | LEGIT | Package Delivery | USPS: Your package was delivered in your mailbox at 2:14 PM today.
+0753 | SCAM | Social Security | SSA Fraud Warning: Your Social Security Number has been linked to money laundering! Call 1-855-555-0250 immediately.
+0754 | LEGIT | Social Security | Social Security Administration: Direct deposit is the safest way to receive your monthly benefit payments.
+0755 | SCAM | Sweepstakes | Home Depot Senior Giveaway: You won a $1,500 Gift Card! Reply with your full name, date of birth, and mother's maiden name to claim.
+0756 | LEGIT | Retail / Loyalty | Publix: Your digital receipt from today's shopping trip is ready in your Club Publix account.
+0757 | SCAM | Utility Company | Natural Gas Alert: A surcharge of $145.00 is past due. Service will be shut off in 1 hour unless you call 1-844-555-0251.
+0758 | LEGIT | Utility Company | Con Edison: Your monthly energy statement is ready at coned.com.
+0759 | SCAM | Wrong Number / Romance | Hi Jennifer, did you pick up the cake? Oh, wrong number! You sound wonderful though. I'm Alex, a retired pilot in Florida.
+0760 | LEGIT | Service Appointment | AutoNation Service: Reminder that your vehicle is scheduled for routine maintenance tomorrow at 8:30 AM.
+0761 | SCAM | Bank / Account Locked | Huntington Bank: Your checking account is suspended due to missing tax info. Verify your SSN and password here: http://huntington-verify26.com
+0762 | LEGIT | Bank / Deposit | Bank of America: Your Social Security direct deposit of $1,920.00 has posted to your checking account.
+0763 | SCAM | Retail / Fake Order | Costco Order Alert: Thank you for purchasing a Samsung 85-inch Smart TV ($1,799.99). Call 1-888-555-0252 immediately if you didn't order this!
+0764 | LEGIT | Retail / Delivery | Amazon: Your Subscribe & Save delivery will arrive tomorrow.
+0765 | SCAM | Toll Road / DMV | Peach Pass Violation: Unpaid toll invoice of $6.15. Pay within 24 hours to avoid a $180 penalty: http://peachpass-pay26.com
+0766 | LEGIT | Transportation | American Airlines: Your flight AA2104 is now boarding at Gate D12.
+0767 | SCAM | Charity / Fake Veteran | Disabled Police & Veterans Fund: Call 1-866-555-0253 or text GIVE to donate $50 via prepaid gift card today.
+0768 | LEGIT | Pharmacy | CVS Pharmacy: Your prescription for AMLODIPINE has 0 refills left. We contacted your doctor for a new prescription.
+0769 | SCAM | Tech Support / Refund | iCloud Storage Dept: Your backup failed and you will be billed $299.99 today unless you call 1-800-555-0254 immediately!
+0770 | LEGIT | Tech Support | HP Support: Your printer firmware update was completed successfully.
+0771 | SCAM | Payment App | Venmo Fraud Alert: A payment of $825.00 is pending. Call 1-877-555-0255 right now to cancel.
+0772 | LEGIT | Payment App | PayPal: You received a refund of $34.99 from "Chewy.com".
+0773 | SCAM | Legal / Jury Duty | Federal Court Clerk: You missed grand jury duty today! Pay a $1,500 fine via wire transfer to avoid arrest. Call 1-832-555-0256.
+0774 | LEGIT | Local Government | Harris County Flood Control: Sign up for free bayou water level alerts at harriscountyfws.org.
+0775 | SCAM | Investment / Gold | Senior Retirement Protection: Move your 401(k) into physical gold coins today and receive $10,000 in free silver! Call 1-800-555-0257.
+0776 | LEGIT | Financial / Tax | Fidelity: Your annual tax reporting schedule is available online at fidelity.com/tax.
+0777 | SCAM | Streaming / TV | Peacock TV Billing: Your payment failed. Update your debit card within 12 hours: http://peacock-update26.com
+0778 | LEGIT | Telecom / Billing | Verizon: Your AutoPay payment of $65.00 was processed today.
+0779 | SCAM | Verification Code Theft | Google Security: Someone is trying to delete your Gmail! Text back the 6-digit verification code we just sent you so we can block them.
+0780 | LEGIT | Retail / Membership | AARP Rewards: You earned 500 points! Redeem them at aarp.org/rewards.
+0781 | SCAM | Tech Support | WINDOWS DEFENDER WARNING: Your PC is infected with Zeus Trojan! Call 1-888-555-0258 immediately!
+0782 | LEGIT | Tech Support | Microsoft: Your security info replacement is complete. Use your updated phone number to sign in.
+0783 | SCAM | Family Emergency | Hi Nana, I'm at the police station because my friend had illegal stuff in his car. I need $2,000 for my lawyer. Can you get Best Buy gift cards?
+0784 | LEGIT | Family | Hi Grandpa! I got the job! Thank you so much for helping me practice for the interview. Love you!
+0785 | SCAM | Government / IRS | IRS Final Demand: You owe $3,890 in back taxes. Federal agents will seize your Social Security checks today unless you call 1-855-555-0259!
+0786 | LEGIT | Government / Benefits | Medicare: Medicare covers an annual "Wellness" visit once every 12 months at no cost to you.
+0787 | SCAM | Medicare / Diabetes | FREE DIABETIC SUPPLIES: Free continuous glucose monitor covered 100% by Medicare! Call 1-800-555-0260 with your Medicare ID number.
+0788 | LEGIT | Healthcare / Portal | Baylor St. Luke's: Your appointment summary from today's visit is available in your patient portal.
+0789 | SCAM | Bank / Fraud Alert | KeyBank Security: Suspicious charge of $1,120.00 at Nordstrom. Click http://keybank-verify26.com and enter your ATM PIN to cancel.
+0790 | LEGIT | Bank / Alert | Wells Fargo: Your checking account statement is now available online at wellsfargo.com.
+0791 | SCAM | Package Delivery | FedEx Alert: Package delayed due to invalid zip code. Pay a $1.25 handling fee here: http://fedex-confirm26.com
+0792 | LEGIT | Package Delivery | Amazon: Your package has been delivered and handed directly to a resident.
+0793 | SCAM | Social Security | SSA Urgent Alert: Your Social Security card was found in an abandoned vehicle! Call Officer Grant at 1-844-555-0261 immediately.
+0794 | LEGIT | Social Security | Social Security Administration: Estimate your future retirement benefits anytime at ssa.gov.
+0795 | SCAM | Sweepstakes | Target Senior Sweepstakes: You won a $750 Gift Card! Enter your bank routing number here to claim: http://target-win26.com
+0796 | LEGIT | Retail / Loyalty | Walgreens: Your prescription is ready, and you have $3 in Walgreens Cash rewards!
+0797 | SCAM | Utility Company | Electric Company Warning: Your smart meter is malfunctioning and power will be cut off in 30 minutes unless you pay $195: 1-866-555-0262.
+0798 | LEGIT | Utility Company | CenterPoint Energy: Report power outages anytime at centerpointenergy.com or by calling 713-207-2222.
+0799 | SCAM | Wrong Number / Romance | Hello, is this the catering company? Oh, wrong number! You sound kind though. I'm Victoria in Chicago, how are you today?
+0800 | LEGIT | Medical Appointment | Texas Eye Institute: Reminder of your eye exam with Dr. Chen on Thursday at 10:00 AM.
+0801 | SCAM | Bank / Account Locked | M&T Bank Alert: Your online banking access is suspended. Verify your SSN here: http://mtbank-26.com
+0802 | LEGIT | Bank / Security | Chase: A new external bank account was linked to your Chase profile. If you authorized this, no action is needed.
+0803 | SCAM | Retail / Fake Order | Apple Billing: Thank you for purchasing an Apple Watch Ultra ($799.00). Call 1-888-555-0263 immediately to cancel.
+0804 | LEGIT | Retail / Pickup | Home Depot: Your curbside pickup order is ready! Tap "I'm Here" in the Home Depot app when you arrive.
+0805 | SCAM | Toll Road / DMV | Bay Area FasTrak: Unpaid toll invoice of $5.40. Pay within 24 hours to avoid a $160 penalty: http://fastrak-pay26.org
+0806 | LEGIT | Transportation | United Airlines: Your checked bag has been loaded onto Flight UA1420!
+0807 | SCAM | Charity / Fake Shelter | ASPCA Emergency Rescue: Senior pets are in danger! Click http://aspca-rescue26.net to donate $40 with your debit card.
+0808 | LEGIT | Pharmacy | HEB Pharmacy: Your prescription for LOSARTAN is ready for pickup until 8:00 PM.
+0809 | SCAM | Tech Support / Refund | McAfee Billing Dept: Your security protection renewed for $419.99. Call 1-800-555-0264 immediately for a full refund.
+0810 | LEGIT | Tech Support | Apple: Your Apple ID password was successfully reset.
+0811 | SCAM | Payment App | Zelle Security: Someone tried to send $1,200 from your bank account. Call 1-877-555-0265 immediately to stop it!
+0812 | LEGIT | Payment App | Venmo: Michael paid you $50.00 for "Dinner". View in the Venmo app.
+0813 | SCAM | Legal / Tax Warrant | IRS Enforcement Dept: A federal tax lien has been filed against your property. Call 1-855-555-0266 within 1 hour to pay via gift card.
+0814 | LEGIT | Local Government | City of Houston 311: Water service maintenance in your area is complete.
+0815 | SCAM | Investment / Crypto | Guaranteed Senior Income: Turn $2,000 into $25,000 in 3 weeks with our crypto fund! Reply YES to speak with an advisor.
+0816 | LEGIT | Financial / Statement | Charles Schwab: Your monthly account statement is ready at schwab.com.
+0817 | SCAM | Streaming / TV | HBO Max Billing: Your payment was declined. Update your credit card within 12 hours: http://hbomax-fix26.com
+0818 | LEGIT | Telecom / Service | T-Mobile: Your international roaming pass is active! Enjoy data and texting during your trip.
+0819 | SCAM | Verification Code Theft | Wells Fargo Fraud Dept: Please text back the 6-digit security code just sent to your phone to stop an unauthorized transfer.
+0820 | LEGIT | Retail / Membership | Costco: Your Costco Shop Card balance is $45.20. Use it online or at any warehouse.
+0821 | SCAM | Tech Support | APPLE SECURITY ALERT: 5 hackers are viewing your iPhone screen! Call 1-888-555-0267 immediately to block them!
+0822 | LEGIT | Tech Support | Microsoft: Your Windows update is ready to install. Restart your computer at a convenient time.
+0823 | SCAM | Family Emergency | Hi Grandma, I got a speeding ticket and have an unpaid warrant. I need $900 cash so I don't go to jail. Can you get CVS gift cards?
+0824 | LEGIT | Family | Hi Mom! Just checking in to see how your physical therapy session went today.
+0825 | SCAM | Government / Grant | Senior Home Improvement Grant: You qualify for $12,000 in free government money for a new roof! Apply here with your SSN: http://senior-roof26.org
+0826 | LEGIT | Government / Parks | Texas Parks & Wildlife: Your annual state park pass has been renewed!
+0827 | SCAM | Medicare / Genetic Testing | MEDICARE HEART & CANCER TEST: Free at-home cheek swab kit! Call 1-800-555-0268 with your Medicare ID number.
+0828 | LEGIT | Healthcare / Lab | Labcorp: Your recent blood work results are ready to view at patient.labcorp.com.
+0829 | SCAM | Bank / Fraud Alert | Synchrony Bank: Unusual purchase of $580.00 at Lowe's. Click http://synchrony-stop26.com to enter your password and decline.
+0830 | LEGIT | Bank / Alert | Capital One: Your monthly statement is ready to view in the Capital One app.
+0831 | SCAM | Package Delivery | USPS Parcel Hold: Your package cannot be delivered due to unpaid postage of $1.75. Pay here: http://usps-postage26.com
+0832 | LEGIT | Package Delivery | UPS My Choice: Your package from Macy's is out for delivery today!
+0833 | SCAM | Social Security | SSA Benefit Reduction: Your Social Security check will be reduced by 30% next month unless you verify your identity here: http://ssa-protect26.com
+0834 | LEGIT | Social Security | Social Security Administration: Social Security will never call or text asking for your SSN or bank details.
+0835 | SCAM | Sweepstakes | Kroger Senior Raffle: You won a $500 Grocery Gift Card! Enter your credit card to pay $3.99 shipping: http://kroger-win26.com
+0836 | LEGIT | Retail / Loyalty | Target Circle: You have $8.50 in Target Circle Rewards ready to redeem!
+0837 | SCAM | Utility Company | Water Dept Shutoff: Your water bill is overdue by $142.00. Service disconnects today at 2:00 PM unless you call 1-844-555-0269.
+0838 | LEGIT | Utility Company | Reliant Energy: Thank you for your payment of $124.60. Your next billing cycle begins tomorrow.
+0839 | SCAM | Wrong Number / Romance | Hi Michael, did you bring the golf clubs? Oh, wrong number! I'm Grace, a retired pharmacist in Seattle, how are you?
+0840 | LEGIT | Service Appointment | Jiffy Lube: Reminder that your vehicle's state inspection expires at the end of this month.
+0841 | SCAM | Bank / Account Locked | Bank of the West: Your checking account is frozen. Verify your PIN and SSN here to unlock: http://botw-unlock26.com
+0842 | LEGIT | Bank / Deposit | Wells Fargo: A mobile check deposit of $80.00 has been credited to your checking account.
+0843 | SCAM | Retail / Fake Order | Best Buy Receipt: Thank you for purchasing an Apple MacBook Air ($1,299.00). Call 1-888-555-0270 immediately if you didn't order this!
+0844 | LEGIT | Retail / Delivery | Walmart: Your delivery driver is on the way with your order! Track live in the Walmart app.
+0845 | SCAM | Toll Road / DMV | I-Pass Illinois Notice: Unpaid toll invoice of $8.10. Pay within 12 hours to avoid a $200 penalty: http://ipass-settle26.com
+0846 | LEGIT | Transportation | Southwest Airlines: Your flight WN819 is on time! Gate C4 opens in 45 minutes.
+0847 | SCAM | Charity / Fake Veteran | Veterans Relief Foundation: Help homeless veterans! Reply with your debit card number or click http://vet-donate26.net to give $50.
+0848 | LEGIT | Pharmacy | Walgreens Pharmacy: Your prescription for GABAPENTIN is ready for pickup.
+0849 | SCAM | Tech Support / Refund | Norton Antivirus: Your 2-year protection plan renewed for $379.99. Call 1-800-555-0271 immediately for a full refund.
+0850 | LEGIT | Tech Support | Dell Support: Your replacement battery has shipped via FedEx.
+0851 | SCAM | Payment App | PayPal Fraud Dept: Someone tried to withdraw $750 from your PayPal. Call 1-877-555-0272 right now to block them!
+0852 | LEGIT | Payment App | Apple Cash: You sent $20.00 to Sarah. View in your Wallet app.
+0853 | SCAM | Legal / Arrest Warrant | Federal Court Marshal: You failed to appear as a witness today! A bench warrant has been issued. Call 1-832-555-0273 immediately.
+0854 | LEGIT | Local Government | Harris County Public Library: Our Winter Book Sale starts this Saturday at 10:00 AM!
+0855 | SCAM | Investment / Gold | Gold IRA Warning: The stock market is crashing! Protect your savings by buying gold coins today. Call 1-800-555-0274.
+0856 | LEGIT | Financial / Dividend | Vanguard: Your quarterly dividend of $98.40 has been deposited into your settlement fund.
+0857 | SCAM | Streaming / TV | Sling TV Billing: Your monthly payment failed. Update your payment card within 24 hours: http://slingtv-fix26.com
+0858 | LEGIT | Telecom / Billing | AT&T: Your monthly internet bill of $50.00 is ready to view at att.com.
+0859 | SCAM | Verification Code Theft | Chase Security: We detected a suspicious login attempt. Please text back the 6-digit verification code we just sent you.
+0860 | LEGIT | Retail / Membership | AAA: Your free annual battery check is available at any AAA Approved Auto Repair facility.
+0861 | SCAM | Tech Support | CRITICAL MAC ERROR: Your MacBook has 4 viruses! Call Apple Security at 1-888-555-0275 immediately!
+0862 | LEGIT | Tech Support | Google: Your Google Drive storage plan was renewed for $19.99/year.
+0863 | SCAM | Family Emergency | Hi Grandpa, I broke my wrist playing basketball and need $500 for the x-ray before they treat me. Can you send CashApp? Don't tell Dad!
+0864 | LEGIT | Family | Hi Grandma! We picked up the photos from the family reunion. I'll bring a set over tomorrow!
+0865 | SCAM | Government / Stimulus | Social Security & IRS Relief: Claim your unclaimed $1,600 inflation relief check today: http://senior-inflation26.org
+0866 | LEGIT | Government / Benefits | VA.gov: Refill your VA prescriptions online anytime using My HealtheVet at myhealth.va.gov.
+0867 | SCAM | Medicare / Back Brace | FREE MEDICARE PAIN RELIEF: Seniors qualify for free orthopedic braces! Call 1-800-555-0276 with your Medicare number.
+0868 | LEGIT | Healthcare / Appointment | Houston Methodist: Reminder of your cardiology appointment with Dr. Patel on Friday at 11:00 AM.
+0869 | SCAM | Bank / Fraud Alert | Citibank Alert: Credit card used for $920.00 at Best Buy. Click http://citi-cancel26.com and enter your card CVV to block it.
+0870 | LEGIT | Bank / Security | Bank of America: Your monthly checking statement is ready to view in Mobile Banking.
+0871 | SCAM | Package Delivery | DHL Delivery Notice: Package held due to incomplete address. Update your address and pay $1.99 here: http://dhl-fix26.com
+0872 | LEGIT | Package Delivery | Amazon: Your package containing "Electric Heating Pad" is out for delivery today.
+0873 | SCAM | Social Security | SSA Suspension Alert: Your Social Security benefits will be suspended tomorrow! Call 1-855-555-0277 immediately.
+0874 | LEGIT | Social Security | Social Security Administration: View your benefit verification letter anytime at ssa.gov.
+0875 | SCAM | Sweepstakes | Walgreens Senior Giveaway: You won a $500 Gift Card! Enter your checking account details here to claim: http://walgreens-win26.com
+0876 | LEGIT | Retail / Loyalty | Kroger: You earned 200 Fuel Points! Save 20 cents per gallon on your next fill-up.
+0877 | SCAM | Utility Company | Electric Utility Shutoff: Power will be disconnected in 45 minutes unless you call 1-844-555-0278 to pay $176.50 immediately.
+0878 | LEGIT | Utility Company | Texas Gas Service: Your monthly statement is ready to view online.
+0879 | SCAM | Wrong Number / Romance | Hi Susan, are we still meeting at the museum today? Oh, wrong number! I'm Daniel, a retired architect in Boston, how are you?
+0880 | LEGIT | Service Appointment | Discount Tire: Your new tires have arrived! Call 713-555-0279 to schedule installation.
+0881 | SCAM | Bank / Account Locked | PNC Bank Security: Unusual login detected. Verify your PIN and SSN here: http://pnc-unlock26.com
+0882 | LEGIT | Bank / Payment | Chase: Thank you for your credit card payment of $140.00.
+0883 | SCAM | Retail / Fake Order | Walmart Order Alert: Thank you for purchasing an Apple iPad Pro ($1,099.00). Call 1-888-555-0280 immediately if you didn't place this!
+0884 | LEGIT | Retail / Pickup | Target: Your order is ready for pickup at the Guest Service desk!
+0885 | SCAM | Toll Road / DMV | SunPass Florida Notice: Unpaid toll invoice of $4.60. Pay within 24 hours to avoid a $150 penalty: http://sunpass-pay26.org
+0886 | LEGIT | Transportation | Delta Air Lines: Flight DL410 to Atlanta is boarding soon at Gate A18.
+0887 | SCAM | Charity / Fake Disaster | Red Cross Flood Relief: Click http://redcross-give26.net to donate $35 right now with your debit card.
+0888 | LEGIT | Pharmacy | CVS Pharmacy: Your prescription for SIMVASTATIN is ready for pickup.
+0889 | SCAM | Tech Support / Refund | Geek Squad Renewal: Your computer protection plan auto-renewed for $369.99. Call 1-800-555-0281 for an immediate refund.
+0890 | LEGIT | Tech Support | HP Smart: Your printer ink levels are low. Visit hpsmart.com to order replacements.
+0891 | SCAM | Payment App | Zelle Fraud Prevention: Someone tried to send $950 from your bank account. Call 1-877-555-0282 immediately to stop it!
+0892 | LEGIT | Payment App | PayPal: You paid $45.00 USD to "City Botanical Gardens".
+0893 | SCAM | Legal / Tax Warrant | IRS Tax Enforcement: A federal arrest warrant has been issued for unpaid taxes. Call 1-855-555-0283 within 1 hour.
+0894 | LEGIT | Local Government | City of Houston 311: Recycling collection in your neighborhood is scheduled for tomorrow morning.
+0895 | SCAM | Investment / Crypto | Senior Crypto Wealth: Turn $3,000 into $30,000 in 30 days! Zero risk, 100% guaranteed returns. Reply JOIN!
+0896 | LEGIT | Financial / Statement | Fidelity Investments: Your quarterly retirement portfolio summary is ready at fidelity.com.
+0897 | SCAM | Streaming / TV | Netflix Billing Alert: Your monthly payment was declined. Update your credit card within 12 hours: http://netflix-update26.com
+0898 | LEGIT | Telecom / Service | Verizon: Your monthly bill is ready to view at verizon.com.
+0899 | SCAM | Verification Code Theft | Bank of America Security: Please text back the 6-digit verification code we just sent you to confirm your identity.
+0900 | LEGIT | Retail / Membership | Sam's Club: Your annual membership renewal is coming up next month.
+0901 | SCAM | Tech Support | WINDOWS SECURITY WARNING: Your PC is infected with spyware! Call 1-888-555-0284 immediately!
+0902 | LEGIT | Tech Support | Apple: Your iCloud backup was completed successfully.
+0903 | SCAM | Family Emergency | Hi Nana, my car broke down on the way to work and I need $400 for a new alternator. Can you get Target gift cards? Don't tell Mom!
+0904 | LEGIT | Family | Hi Dad! The grandkids drew pictures for you and we'll bring them over on Sunday!
+0905 | SCAM | Government / Grant | Federal Senior Energy Grant: You qualify for $4,500 in free government money! Apply here with your SSN: http://senior-energy26.org
+0906 | LEGIT | Government / Weather | NWS Houston: A Heat Advisory is in effect tomorrow from 12:00 PM to 7:00 PM.
+0907 | SCAM | Medicare / Hearing Aid | FREE MEDICARE HEARING AIDS: Rechargeable digital hearing aids covered 100% by Medicare! Call 1-800-555-0285.
+0908 | LEGIT | Healthcare / Lab | Quest Diagnostics: Reminder of your lab appointment tomorrow at 8:30 AM.
+0909 | SCAM | Bank / Fraud Alert | Capital One Security: Unusual charge of $840.00 at Walmart. Click http://capone-verify26.com to enter your password and decline.
+0910 | LEGIT | Bank / Alert | Discover: Your payment of $110.00 has posted to your Discover card account.
+0911 | SCAM | Package Delivery | USPS Delivery Alert: Package cannot be delivered due to invalid street number. Confirm address and pay $1.35: http://usps-street26.com
+0912 | LEGIT | Package Delivery | FedEx: Your package from L.L.Bean is out for delivery today!
+0913 | SCAM | Social Security | SSA Legal Alert: Your Social Security Number was used to rent a vehicle involved in a crime! Call Officer Davis at 1-844-555-0286.
+0914 | LEGIT | Social Security | Social Security Administration: Sign up for email or text alerts at ssa.gov.
+0915 | SCAM | Sweepstakes | Publix Senior Giveaway: You won a $500 Grocery Gift Card! Enter your credit card to pay $2.99 shipping: http://publix-win26.com
+0916 | LEGIT | Retail / Loyalty | CVS ExtraCare: Your prescription is ready, and you have $5.00 in ExtraBucks Rewards!
+0917 | SCAM | Utility Company | Gas Utility Shutoff: Service disconnects today at 3:00 PM unless you call 1-866-555-0287 to pay $138.00 immediately.
+0918 | LEGIT | Utility Company | CenterPoint Energy: Thank you for your payment of $94.20.
+0919 | SCAM | Wrong Number / Romance | Hi David, did you pick up the wine? Oh, wrong number! I'm Claire, a retired teacher in Oregon, how are you?
+0920 | LEGIT | Service Appointment | Firestone Complete Auto Care: Reminder of your oil change appointment tomorrow at 9:00 AM.
+0921 | SCAM | Bank / Account Locked | US Bank Alert: Your checking account is frozen. Verify your PIN and SSN here: http://usbank-unlock26.com
+0922 | LEGIT | Bank / Deposit | Chase: A direct deposit of $1,750.00 has posted to your checking account.
+0923 | SCAM | Retail / Fake Order | Amazon Receipt: Thank you for purchasing a Sony PlayStation 5 ($549.00). Call 1-888-555-0288 immediately if you didn't authorize this!
+0924 | LEGIT | Retail / Delivery | Target: Your Shipt delivery shopper has started shopping your order!
+0925 | SCAM | Toll Road / DMV | HCTRA EZ TAG Notice: Unpaid toll invoice of $5.80. Pay within 12 hours to avoid a $175 penalty: http://hctra-settle26.com
+0926 | LEGIT | Transportation | American Airlines: Your flight AA1108 to Dallas is on time!
+0927 | SCAM | Charity / Fake Veteran | Wounded Warriors Appeal: Reply with your debit card number or click http://wounded-donate26.net to give $45 today.
+0928 | LEGIT | Pharmacy | Walgreens Pharmacy: Your prescription for OMEPRAZOLE is ready for pickup.
+0929 | SCAM | Tech Support / Refund | McAfee Total Protection: Your 2-year security plan renewed for $399.00. Call 1-800-555-0289 immediately for a refund.
+0930 | LEGIT | Tech Support | Microsoft: Your OneDrive storage is 75% full. Manage files at onedrive.live.com.
+0931 | SCAM | Payment App | Venmo Fraud Dept: Someone tried to withdraw $650 from your Venmo. Call 1-877-555-0290 right now to block them!
+0932 | LEGIT | Payment App | Zelle: You received $60.00 from Laura. The money is in your bank account.
+0933 | SCAM | Legal / Arrest Warrant | County Sheriff Dept: You failed to appear for jury duty today! Call Sgt. Miller at 1-832-555-0291 immediately to pay a fine.
+0934 | LEGIT | Local Government | Harris County Public Health: Free blood pressure screenings for seniors this Thursday at the clinic.
+0935 | SCAM | Investment / Gold | Gold IRA Alert: Move your IRA into tax-free gold coins today! Call 1-800-555-0292 for a free $5,000 silver bonus!
+0936 | LEGIT | Financial / Dividend | Charles Schwab: Your quarterly dividend of $115.20 has been deposited.
+0937 | SCAM | Streaming / TV | Disney+ Billing: Your monthly payment failed. Update your payment card within 24 hours: http://disneyplus-fix26.com
+0938 | LEGIT | Telecom / Billing | AT&T: Your AutoPay payment of $70.00 was processed today.
+0939 | SCAM | Verification Code Theft | Wells Fargo Security: Please text back the 6-digit verification code we just sent you to secure your profile.
+0940 | LEGIT | Retail / Membership | Costco Wholesale: Your annual Executive Membership 2% Reward has been issued!
+0941 | SCAM | Tech Support | APPLE ICLOUD WARNING: Your iPhone is infected with spyware! Call 1-888-555-0293 immediately!
+0942 | LEGIT | Tech Support | Google: Your Google Account password was changed. If this was you, no action is needed.
+0943 | SCAM | Family Emergency | Hi Grandpa, I got a traffic ticket and need $650 cash so I don't go to jail. Can you get Walmart gift cards?
+0944 | LEGIT | Family | Hi Mom! Just checking in to see if you need anything from the pharmacy before I visit this afternoon.
+0945 | SCAM | Government / Grant | Senior Housing Grant: You qualify for $8,500 in free government money! Apply here with your SSN: http://senior-housing26.org
+0946 | LEGIT | Government / Parks | National Park Service: Seniors 62+ can get a lifetime pass to federal recreation sites at store.usgs.gov.
+0947 | SCAM | Medicare / Genetic Testing | MEDICARE DNA SCREENING: Free at-home cheek swab kit! Call 1-800-555-0294 with your Medicare ID number.
+0948 | LEGIT | Healthcare / Lab | Houston Methodist: Your recent lab results are ready to view in MyChart.
+0949 | SCAM | Bank / Fraud Alert | Chase Security: Unusual purchase of $790.00 at Target. Click http://chase-stop26.com to enter your password and decline.
+0950 | LEGIT | Bank / Alert | Bank of America: Your monthly statement is ready to view in the mobile app.
+0951 | SCAM | Package Delivery | UPS Parcel Hold: Package cannot be delivered due to unpaid postage of $1.85. Pay here: http://ups-postage26.com
+0952 | LEGIT | Package Delivery | USPS Informed Delivery: Your package is out for delivery today!
+0953 | SCAM | Social Security | SSA Benefit Reduction: Your Social Security check will be reduced unless you verify your identity here: http://ssa-verify26.com
+0954 | LEGIT | Social Security | Social Security Administration: Social Security will never threaten you over the phone.
+0955 | SCAM | Sweepstakes | Home Depot Senior Raffle: You won a $500 Gift Card! Enter your credit card to pay $3.95 shipping: http://homedepot-win26.com
+0956 | LEGIT | Retail / Loyalty | Walgreens: You have $7.00 in Walgreens Cash rewards ready to redeem!
+0957 | SCAM | Utility Company | Electric Dept Shutoff: Service disconnects today at 4:00 PM unless you call 1-844-555-0295 to pay $156.00 immediately.
+0958 | LEGIT | Utility Company | Reliant Energy: Your monthly energy usage report is ready at reliant.com.
+0959 | SCAM | Wrong Number / Romance | Hi Mark, did you bring the rackets? Oh, wrong number! I'm Helen, a retired nurse in Seattle, how are you?
+0960 | LEGIT | Service Appointment | Jiffy Lube: Your vehicle maintenance receipt has been emailed to you.
+0961 | SCAM | Tech Support | CRITICAL SECURITY ALERT: Your browser is locked due to a trojan virus! Call 1-800-555-0296 immediately to unlock your computer.
+0962 | LEGIT | Tech Support | Apple: Your subscription to iCloud+ (50 GB) was renewed for $0.99.
+0963 | SCAM | Family Emergency | Hi Grandma, my friend and I are stranded out of state and need $500 for bus tickets home. Can you send money via Zelle? Don't tell Mom!
+0964 | LEGIT | Family | Hi Grandma! Happy Anniversary to you and Grandpa! We're so excited to celebrate with you tonight!
+0965 | SCAM | Government / IRS | IRS Audit Notice: Your tax return was flagged for fraud. Call 1-888-555-0297 within 2 hours to avoid asset seizure.
+0966 | LEGIT | Government / Benefits | Medicare.gov: You can review your Medicare claims and preventive services anytime at MyMedicare.gov.
+0967 | SCAM | Medicare / Equipment | FREE MEDICARE WALKERS & SCOOTERS: Seniors qualify for free mobility equipment covered by Medicare! Call 1-800-555-0298 today.
+0968 | LEGIT | Healthcare / Pharmacy | CVS Pharmacy: Your prescription for METOPROLOL is eligible for 90-day supply refills. Ask your pharmacist!
+0969 | SCAM | Bank / Fraud Alert | Wells Fargo Alert: Suspicious ATM withdrawal of $600.00. Click http://wf-atm-stop26.com and enter your PIN to block it.
+0970 | LEGIT | Bank / Security | Chase: Thank you for enrolling in paperless statements. View your statements anytime in the Chase app.
+0971 | SCAM | Package Delivery | FedEx Express: Your package is waiting at our depot. Pay a $1.10 storage fee here to schedule delivery: http://fedex-depot26.com
+0972 | LEGIT | Package Delivery | Amazon: Your return of "Reading Glasses 3-Pack" has been received and your refund of $14.99 has been issued.
+0973 | SCAM | Social Security | SSA Fraud Division: Your Social Security Number has been suspended due to suspicious wire transfers. Call 1-855-555-0299 immediately.
+0974 | LEGIT | Social Security | Social Security Administration: Visit ssa.gov/scamawareness to learn how to recognize and report government imposter scams.
+0975 | SCAM | Sweepstakes | Walmart Senior Giveaway: Congratulations! You won a $1,000 Gift Card! Reply with your SSN and bank routing number to claim.
+0976 | LEGIT | Retail / Loyalty | Kroger: Thank you for shopping at Kroger! Your fuel points balance is now 350 points.
+0977 | SCAM | Utility Company | Water Dept Urgent: Your water service will be shut off in 1 hour due to an unpaid $130.00 balance. Call 1-866-555-0300 to pay now.
+0978 | LEGIT | Utility Company | CenterPoint Energy: Thank you for signing up for Outage Tracker alerts!
+0979 | SCAM | Wrong Number / Romance | Hello, is this the golf pro? Oh, excuse me, wrong number! You seem like a very kind gentleman. I'm Sarah in California, how is your day?
+0980 | LEGIT | Service Appointment | Discount Tire: Thank you for your business! Your tire warranty certificate is available at discounttire.com.
+0981 | SCAM | Bank / Account Locked | Citibank Security: Your credit card has been frozen. Verify your SSN and CVV here to unlock: http://citi-card-unlock26.com
+0982 | LEGIT | Bank / Deposit | Bank of America: Your dividend check mobile deposit of $65.00 has cleared and funds are available.
+0983 | SCAM | Retail / Fake Order | Best Buy Invoice: Thank you for buying an Apple iPad Pro ($1,199.00). Call 1-888-555-0301 immediately if you didn't place this order!
+0984 | LEGIT | Retail / Pickup | Walmart: Thank you for picking up your order! View your digital receipt in the Walmart app.
+0985 | SCAM | Toll Road / DMV | Texas DMV Final Notice: Unpaid toll of $4.95. Pay today to avoid a $150 penalty and license suspension: http://txdmv-toll-pay26.com
+0986 | LEGIT | Transportation | United Airlines: Thank you for flying United! Your MileagePlus miles from today's trip have been credited.
+0987 | SCAM | Charity / Fake Disaster | Red Cross Emergency: Help disaster victims right now! Click http://redcross-help26.net to enter your credit card details.
+0988 | LEGIT | Pharmacy | HEB Pharmacy: Your flu shot appointment is confirmed for tomorrow at 10:30 AM.
+0989 | SCAM | Tech Support / Refund | Norton Protection: Your annual subscription renewed for $399.99. Call 1-800-555-0302 immediately to cancel and get a refund.
+0990 | LEGIT | Tech Support | Apple: Your AppleCare+ monthly plan payment of $9.99 was processed.
+0991 | SCAM | Payment App | Zelle Security: A payment of $800.00 is pending. Call 1-877-555-0303 right now and read back your security code to stop it!
+0992 | LEGIT | Payment App | PayPal: Thank you for using PayPal! Your payment to "Local Meals on Wheels" has been completed.
+0993 | SCAM | Legal / Arrest Warrant | Federal Court Marshal: You missed a mandatory court appearance today! Call 1-832-555-0304 immediately to pay a fine and avoid arrest.
+0994 | LEGIT | Local Government | City of Houston 311: Thank you for contacting 311! Your neighborhood trash pickup schedule remains unchanged for the holiday week.
+0995 | SCAM | Investment / Gold | Senior Gold IRA: Protect your retirement savings from market crashes! Call 1-800-555-0305 today for a free investor guide and $5,000 bonus.
+0996 | LEGIT | Financial / Statement | Vanguard: Your annual tax forms are now ready to view and download at vanguard.com.
+0997 | SCAM | Streaming / TV | Netflix Billing: Your payment method failed. Update your credit card within 12 hours to avoid losing your account: http://netflix-fix26.com
+0998 | LEGIT | Telecom / Billing | Verizon: Thank you for your payment! Your wireless account balance is $0.00.
+0999 | SCAM | Verification Code Theft | Amazon Security: We noticed a suspicious login attempt. Please text back the 6-digit verification code we just sent you to secure your account.
+1000 | LEGIT | Retail / Membership | AARP: Thank you for being an AARP member! Log in at aarp.org anytime to explore member discounts, health resources, and fraud alerts.
+
+================================================================================
+END OF DATASET (1,000 RECORDS: 500 SCAM / 500 LEGIT)
+================================================================================

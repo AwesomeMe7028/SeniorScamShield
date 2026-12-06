@@ -1,0 +1,20 @@
+{
+  "name": "senior-scam-shield",
+  "version": "1.0.0",
+  "description": "Local scam checker for seniors and their families using neural networks and pattern rules.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "train:links": "node train-link-model.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "better-sqlite3": "^11.3.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "libphonenumber-js": "^1.13.18"
+  }
+}

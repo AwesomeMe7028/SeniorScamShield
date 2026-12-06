@@ -1,0 +1,27 @@
+1 | SCAM | Phone Call | Hi, I am calling from Microsoft. Your computer has a virus. Tell me your password so I can fix it.
+2 | SCAM | Phone Call | This is the Social Security Administration. Your number has been suspended. Press 1 or give me your Social Security number to avoid arrest.
+3 | SCAM | Phone Call | Hello, this is Amazon. A charge of $500 was made on your account. Read me the code we just texted you to cancel it.
+4 | SCAM | Phone Call | I am calling from your bank's fraud department. Tell me your PIN and account number so we can stop the theft.
+5 | SCAM | Phone Call | Grandma, it's me, I'm in trouble. Please don't tell Mom. Send money right now and give me the card numbers.
+6 | SCAM | Phone Call | This is Medicare. We need to verify your Medicare number and bank details to send your new card today.
+7 | SCAM | Phone Call | You have been charged $200 for a subscription. To get a refund, tell me your bank login and the code on your phone.
+8 | SCAM | Phone Call | Officer Davis here. There is a warrant for your arrest. Pay the fine with gift cards today and read me the numbers.
+9 | SCAM | Phone Call | Hi, I'm from Apple support. Someone hacked your account. Give me remote access to your computer and your password.
+10 | SCAM | Phone Call | This is the IRS. You owe back taxes. Send payment by wire transfer in the next hour or we will send police.
+11 | SCAM | Phone Call | I'm calling from the electric company. Your power will be shut off today unless you pay now with a prepaid card.
+12 | SCAM | Phone Call | Congratulations, you won a free cruise. Give me your credit card number to cover the small fee.
+13 | SCAM | Phone Call | We are calling from Visa. Your card was charged twice. Please confirm your card number and PIN to reverse it.
+14 | SCAM | Phone Call | Your grandson is in the hospital after an accident. Send money by Zelle immediately and do not tell anyone.
+15 | SCAM | Phone Call | Hello, Windows technical department. Your license expired. Tell me the verification code to renew it.
+16 | LEGIT | Phone Call | Hi Mom, it's me. I'm running late, I'll call you back when I get to the house.
+17 | LEGIT | Phone Call | Hello, this is Dr. Patel's office calling to confirm your appointment tomorrow at 10. No need to call back.
+18 | LEGIT | Phone Call | Hi, this is your pharmacy. Your prescription is ready for pickup. Have a great day.
+19 | LEGIT | Phone Call | Never share your PIN or password with anyone, including bank staff. We will never ask for it.
+20 | LEGIT | Phone Call | Your Microsoft account password was changed. If this wasn't you, visit account.microsoft.com to review activity.
+21 | LEGIT | Phone Call | Hey grandpa, are we still on for lunch on Sunday? Let me know what time works.
+22 | LEGIT | Phone Call | This is a reminder from the library that your book is due Friday. You can renew it online.
+23 | LEGIT | Phone Call | Hi, it's your neighbor. I picked up your mail while you were away, I'll drop it off tonight.
+24 | LEGIT | Phone Call | Your bank will never call and ask for your PIN. If you get such a call, hang up and call the number on your card.
+25 | LEGIT | Phone Call | Hello, this is the dentist's office. We have an opening Thursday if you want to move your cleaning.
+26 | LEGIT | Phone Call | Your Amazon package was delivered to the front door. No action is needed.
+27 | LEGIT | Phone Call | Hi dear, thanks for the lovely birthday card. I'll call you this weekend and we can catch up.

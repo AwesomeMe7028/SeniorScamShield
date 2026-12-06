@@ -1,0 +1,263 @@
+SENIOR SCAM SHIELD
+Project Overview
+Generated: December 5, 2026
+
+===============================================================================
+1. PURPOSE
+===============================================================================
+
+Senior Scam Shield is a browser-based checker intended to help older adults and
+their families pause and review suspicious messages, written call transcripts,
+links, and phone-number patterns. It explains the indicators it found, assigns
+a pattern-based score, and gives practical next steps.
+
+It is a screening aid, not a fraud investigation service, identity verifier,
+telecommunications lookup, or guarantee that something is safe. It analyzes
+text and number patterns only. It does not listen to live calls, inspect
+pictures, open links, or verify who contacted the user.
+
+===============================================================================
+2. WHAT THE APP DOES
+===============================================================================
+
+MESSAGE CHECKS
+  - Accepts pasted messages, emails, or a written description/transcript of a
+    call.
+  - Looks for language and patterns such as urgency, hard-to-trace payments,
+    requests for passwords or one-time codes, threats, secrecy, family
+    emergencies, prizes, and remote-access requests.
+  - Examines up to three links found in a message using the same URL rules as
+    standalone link checks.
+  - Returns plain-language reasons, a risk score, and advice.
+  - Uses the local message neural network and scam-pattern rules. No message is
+    sent to an external AI service.
+
+LINK CHECKS
+  - Accepts a pasted address without opening or fetching it.
+  - Uses a locally loaded neural network plus URL-specific rules.
+  - Looks at domain and URL structure: HTTP versus HTTPS, numeric hosts,
+    shortened links, unusual ports, suspicious top-level domains, look-alike
+    characters, long or hyphen-heavy hostnames, login details in the address,
+    brand impersonation, and redirect parameters.
+  - Displays a danger score and a link-specific result such as "Looks low risk,"
+    "Be careful," or "Likely dangerous."
+  - A high neural-network signal by itself is not enough to raise an unfamiliar
+    URL above the safe-score range. The final score requires corroborating URL
+    rule evidence. Known official domains also have a limited low-rule-score
+    safeguard. This reduces false alarms observed on ordinary unfamiliar
+    domains; it cannot establish that a site is safe.
+
+PHONE PATTERN CHECKS
+  - Parses a number with libphonenumber-js, using the U.S. as the default region.
+    International numbers should include their country calling code.
+  - Reports the numbering-plan region/calling code, whether the format is valid,
+    and the recognized number type when available.
+  - For valid U.S. numbers, summarizes complaint patterns for the first three
+    digits (area code) when there are enough records. It does not search for an
+    exact number or claim that a complaint proves fraud.
+  - Applies modest extra caution to non-U.S. numbering regions, more caution to
+    invalid formats and premium-rate formats, and may add caution when enough
+    area-code complaint records concern impersonation.
+  - Explains that caller ID can be spoofed and that the displayed numbering
+    region does not tell where the caller is physically located.
+
+OTHER USER-FACING FEATURES
+  - Light and dark themes. The initial theme follows the device preference;
+    manual selection is saved in browser local storage.
+  - Recent-check history, a family-friendly copy-result button, general safety
+    advice, and an expandable "How this checker works" section.
+  - An accuracy-test button that runs the local test sets and displays model
+    metrics.
+  - Accessibility basics including a skip link, semantic tabs, labels, and
+    live announcements for results/errors.
+
+===============================================================================
+3. HOW A REQUEST FLOWS THROUGH THE APP
+===============================================================================
+
+  1. The browser serves the HTML, CSS, and vanilla JavaScript interface from the
+     Express server.
+  2. The browser posts the selected type and input to POST /api/check.
+  3. The server validates the type and requires nonempty input of at most 5,000
+     characters.
+  4. Message and link checks use local neural networks and rules. Phone checks
+     use local numbering-plan and prefix-pattern analysis. No external AI API is
+     called.
+  5. The server saves the result and a maximum 500-character input excerpt to
+     the local SQLite database, then returns the score, verdict, reasons, and
+     advice to the browser.
+  6. The browser renders the result, refreshes the recent-check list, and
+     refreshes the local statistics.
+
+The URL feature extractor parses and tokenizes an address locally. It does not
+make an HTTP request to the submitted website. Phone parsing and complaint
+aggregation are also local.
+
+===============================================================================
+4. HOW THE DETECTORS WERE BUILT
+===============================================================================
+
+MESSAGE MODEL AND RULES
+  - The local training code loads labeled examples from:
+      data/dataset.txt
+      data/extra.txt
+      data/sms_spam.csv
+      data/call_scam.txt
+      data/call_legit.txt
+  - It normalizes text for duplicate detection, removes duplicate examples
+    with conflicting labels, and makes a seeded 80/20 train/test split within
+    source and label groups.
+  - Text features include words, adjacent word pairs, selected character
+    prefixes/suffixes, and a small set of explicit indicators such as whether
+    scam rules matched, whether suspicious links appeared, capitalization, and
+    exclamation marks.
+  - The vocabulary is limited to the most frequent 4,500 eligible tokens. A
+    small feed-forward neural network with a 24-unit hidden layer is trained
+    locally for 14 epochs using class weighting and L2 regularization.
+  - The final message score blends 80% neural-network output with 20% explicit
+    rule score. If the rule score is already high (60 or greater), it acts as a
+    floor so the network cannot reduce that strong rule result.
+  - Message data contains both scams and unwanted/marketing spam. A warning is
+    not proof of fraud, and training results may not generalize to new wording
+    or populations.
+
+LINK MODEL
+  - The offline trainer reads the supplied malicious_phish.csv dataset. The
+    observed file contained 651,191 rows:
+      benign:      428,103
+      defacement:   96,457
+      phishing:     94,111
+      malware:      32,520
+  - Defacement, phishing, and malware are combined into one "malicious" class.
+  - The streaming trainer samples up to 30,000 benign and 30,000 malicious
+    examples, creates a domain-group-held-out test set, and trains a small
+    feed-forward neural network for six epochs with 16 hidden units.
+  - Inputs are 16,384 hashed lexical features plus 24 numeric structural URL
+    features. Features include host/path/query tokens and measures such as URL
+    length, digit/hyphen counts, protocol, encoded characters, IP-host status,
+    shortener status, and risky-TLD status.
+  - The resulting weights and evaluation metadata are written to
+    data/link_model.json. The trainer does not write the sampled raw URLs into
+    that artifact. Training can be repeated with:
+      npm run train:links -- /path/to/malicious_phish.csv
+  - At runtime the URL score blends 65% model score with 35% URL-rule score,
+    never goes below the URL-rule score, and caps a model-only signal at 34
+    when the summed URL-rule score is below 35. This policy was added because
+    the model gave very high raw scores to some ordinary, unfamiliar sites.
+  - The model's domain split uses an approximate suffix list, not a complete
+    public-suffix database, so its held-out-domain metrics have limitations.
+
+PHONE PATTERN DATA
+  - Phone parsing comes from the libphonenumber-js package.
+  - data/phone_complaints.json is used to aggregate counts and report subjects
+    by U.S. three-digit prefix. The detector requires a minimum number of
+    distinct numbers to show a summary, and it does not use exact-number
+    matches as evidence.
+  - Complaint records are not verified scam labels and do not include a
+    call-volume denominator. Prefix totals alone do not increase the risk
+    score. The risk score is an uncalibrated indicator, not a fraud probability.
+
+===============================================================================
+5. SCORES, TEST RESULTS, AND LIMITS
+===============================================================================
+
+For message and link checks, general score bands are:
+  0-34:  low/safe-range result
+  35-59: caution
+  60-100: high warning
+
+Phone results use their own wording ("Few number-pattern concerns," "Some
+number-pattern caution," or "Several pattern warnings") and always include
+number-specific limitations. None of these scores is a calibrated probability
+that a particular message, URL, or caller is fraudulent.
+
+Latest observed test results:
+  - Link neural network: 86.9% accuracy, 91.2% precision, and 83.6% recall on
+    11,705 held-out examples at a 0.5 model threshold. The majority-class
+    baseline was 53.7%. These are raw model metrics on the supplied,
+    dataset-derived domain split, not real-world effectiveness.
+  - Message blended detector: 98.8% accuracy, 98.7% precision, and 95.8% recall
+    on 1,396 held-out examples in the latest observed run. This result is also
+    limited to the app's local labeled data and test split.
+
+Important limitations:
+  - A good held-out score does not guarantee performance on real-world scams,
+    new campaigns, slang, other languages, or unusual legitimate messages.
+  - URL dataset labels are merged into one malicious category, so the model
+    does not distinguish phishing from malware or defacement. The neural score
+    is not calibrated; an unfamiliar legitimate domain can receive a high raw
+    model score. The rule-corroboration cap limits the resulting warning.
+  - The official-domain list is finite. A familiar name, HTTPS, or a low score
+    does not prove that the page or sender is legitimate.
+  - Phone numbering patterns cannot identify the caller or detect spoofing.
+    Complaint totals are not scam rates.
+  - The checker analyzes pasted text only. It does not inspect images, record
+    calls, or monitor a device.
+
+===============================================================================
+6. TECHNICAL DESIGN AND FILE MAP
+===============================================================================
+
+  server.js              Express app, API routes, input validation, fallback.
+  detector.js            Message model/rules, URL rules/model combination,
+                         phone parsing and prefix-pattern scoring, test metrics.
+  link-features.js       Shared URL parsing and feature extraction used by
+                         both training and runtime inference.
+  link-model.js          Loads the trained link weights and performs inference.
+  train-link-model.js    Offline streaming trainer for the supplied URL CSV.
+  db.js                  SQLite schema and operations for history and metrics.
+  public/index.html       Checker interface and accessibility structure.
+  public/app.js           UI interactions, API calls, result display, themes.
+  public/style.css        Layout, responsive styling, light/dark themes.
+  data/link_model.json   Trained link-network weights and evaluation metadata.
+  data/shield.db         Local SQLite history and test metrics, created/used by
+                         the app.
+  data/                  Local message examples, phone complaint data, and
+                         other supplied training inputs.
+
+Main technologies: Node.js, Express, plain HTML/CSS/JavaScript, better-sqlite3,
+and libphonenumber-js. The neural-network training and inference code is custom
+JavaScript and does not rely on a separate machine-learning framework.
+
+===============================================================================
+7. API AND RUNNING LOCALLY
+===============================================================================
+
+  GET  /api/health   Reports server health and confirms local analysis mode.
+  POST /api/check    Checks { "type": "message|url|phone", "input": "..." }.
+  GET  /api/history  Returns the latest ten saved checks.
+  GET  /api/stats    Returns counts and the latest saved test metrics.
+  POST /api/test     Runs the local evaluation and saves the metrics.
+
+Typical setup:
+  1. Install Node.js 18 or newer.
+  2. Run: npm install
+  3. Run: npm start
+  4. Open: http://localhost:3000
+
+The app also supports:
+  npm run dev
+  npm run train:links -- /path/to/malicious_phish.csv
+
+The optional PORT environment variable can change the local server port.
+
+===============================================================================
+8. PRIVACY AND DEPLOYMENT NOTES
+===============================================================================
+
+All analysis runs on the local server. The app does not connect to Claude or
+another external AI service, and the browser uses system fonts rather than
+requesting fonts from an external service. After dependencies and project data
+are installed, runtime analysis does not require internet access.
+
+Check records are saved in the local data/shield.db database. The server stores
+at most the first 500 characters of an input with its result; this can still
+contain personal or sensitive text. Keep the database private and remove it
+according to the user's data-retention needs. Existing history is not deleted
+by this update.
+
+The current server has no user authentication and uses permissive CORS
+middleware. It is suitable as a local development/demo app, not as-is for
+public internet deployment. A public deployment would need an explicit
+security/privacy review, access controls, restricted origins, secure
+configuration, and a clear data-retention policy.
